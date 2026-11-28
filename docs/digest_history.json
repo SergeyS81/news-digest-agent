@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-10-29T14:09:57.453981+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "ИИ для жалоб казанцев и доставка дронами: что показали на Kazan Digital Week - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVjRmUTZWT1dMMmhRRXZjMFE2NlRUN3ZLWlNfaEhxMkltaWhTblFoWnVCbVVQUFoyU2o1LXk4c1g1Z2RzRE5faDVDWUd0NU9Jcl9PR1g5Ui1DblNoaDdJUHNqUzFJWUZpRnhjSURYMS1zelk5VE9LNXRUakstUnRwdTFuYWs3Q0hmci1sX2gwWVhYOGw2SHNzYkN2R25MbFlMenBBOE5LTUw4UHc1RjJWaFpYMUtXd01Y?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Months after release of GPT-6 Astra, report says two top Chinese AI companies ‘copied’ what OpenAI called - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPSEFnLXcyRUZuZ1dzUC1QY01WMDNQNmJHb05UdDBaRzh5ZEx0Q0w4TDM5Nk0xbkNlNXYxQm1UTmQ4Ry02TmJZc2p2bkFXa1VmdzdkU0hYYWtFb1NBOVlmWkdSZ0FVOGxBUFV1aE1NTkIwdVlGNkViSEZ2YXdVLWVmTHFWcjhVeWlWUHV0aU5mQTJFYzhMbnNpWnhydWdtcHdQWTBTRHo4V080V3d2UHV4OFV4V0FmN2JiU1g0V1lZTEE2bVREbmxrTFFKVWY3RUdNZHAyY19FZFNyOFZTeTFVT0tGOHItczNyM2JaNUxlWk1XMElfbzJPZ2lOdDl6YUJ2NWJGM2lJUml0cU1zXzRzZHdjSjVLdFk1OEgyb195R1dxdHVrMm5FY25jRTBSa3ljazRWLWJmb09IaFJ6SWlfTFVxbFp0Yko1WXhr0gHQAkFVX3lxTE54THlBeVRUd05XVThWUk5rY0FUdnNKT2FMaEFtR0hiUW82Ui1pMjFCSFRWUno0cTF6Qk1SVHd1aE51U0JnWlZyVEdoYWdXQkFCQWQ4Wk5mdDZXdHRNb3ZnYXMteXJQODRiWFg0eHNGOW51N0g1MFlsY0czTnQ5b0JTWWhUTllLSk1wUTdYZ2FHNUtPay0yekVqQkg3YnFfU1c3Mmo3QkFQYUtBUWhYc0h0VFI1Q1RPTjRwS0QzNXN2RXZRVy1PMHlWU2xTNU5KNGlZT04taXN3SFFHU1pLbFByOXY0cy1meEVhbGYzOUlxbHVRZUUyQThaSUJXY203VTBGc1REbWJ2VWY2Y3UzTm4weGFQUURteHB4X1lhVEtIeVhGWnUxOFYzcUNaaWRMeVZYQlZndHdRcWZuSzFnSDBkUmpxcFptbGRyRTloX3F4dA?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-10-29T20:13:54.064873+00:00",
     "sent": true,
     "items": [
@@ -1403,5 +1387,10 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTkxiTzVqQVJhM1NaZW5DLTNCY0gyWXozSkYxWnIyUjFzX0F1TXZMdktzS1o0U0pUUUhFV2lFb2ludTc5RXZRWjEzcjNxdHB6R1VvTmwyWmR6NmRTcW5rdkc2UklqbFQ2aS1XNG9kdW9mSkdMdHgwZHgxNks5V0RXRjJ3WnRNbDh1bzBGcUxGUkpObTZnUVFqSnNR?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-11-28T18:51:53.326979+00:00",
+    "sent": false,
+    "items": []
   }
 ]
