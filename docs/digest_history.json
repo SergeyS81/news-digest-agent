@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-10-29T20:13:54.064873+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Врачи Татарстана восстановили пищевод пациента после тяжёлого разрыва - Медицинская Россия",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3RsMk4yeUhDVHFiUmdDVVoyeU1aTEtlMWN3aUE1Qk94bmRWX1I5VmdKbmo1OHd2QUJHTTAwc19QUGRGc1h3MzhwaGFJaHVfOTNIU2RCcm9SUG0zN2JUeTdNT0JNRWlaQTEycEk2M01vWVR2UnVFT0NUclg1akZTci1DSEVFZkR6SjBV?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Сидякин выступил против запрета нейросетей для детей - Общественная служба новостей",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUh3YUo3R1ViU1BCRW4zTTc0ZlpKUVVvNjg2LTl0c1RRWFJaYlNKU0l5UGtwZ0RzaldmZG56V2FZN1hpSXVZU1p1UkhBWHhuSGpqY0tvX1dFR2VBWGxhWHc0UVB4elVRTXJ2M0VjVktPdVVYcXFjOHpWa2R0cU82VnZZTEtIRm1QN1YwNFFWNFVIQlBu?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-10-30T00:50:42.840674+00:00",
     "sent": false,
     "items": []
@@ -1390,6 +1374,11 @@
   },
   {
     "run_at": "2026-11-28T18:51:53.326979+00:00",
+    "sent": false,
+    "items": []
+  },
+  {
+    "run_at": "2026-11-29T00:29:54.754416+00:00",
     "sent": false,
     "items": []
   }
