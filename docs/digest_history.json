@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-10-30T14:01:54.502158+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Как перемирие в Алешках способно остановить СВО - URA.RU",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mNXNxNm1hYnNGNEVaZXlhdEFpNTNnT0YyMlpwNmJMUDZuWTYtNV94LTFGUXpfcFdJMUZUVDFDZGd5UUFOS1gzTjB5VHI?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-10-30T19:15:04.603391+00:00",
     "sent": true,
     "items": [
@@ -1374,6 +1363,27 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "10 взломов в день: основатель Binance о новых угрозах - Hash Telegraph",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXk5c2hfckZaS0M1ZFdCTWZyVE9yR1pER0hzQlZVbzduV2N1MFNUNmJCZWdsMHlWTXB0MjhsbnVuekVQbWhob09XR3lOWHdYODdPU0EtejdZQXRKTkpBRHlmT2RXYXZlTl9JR2Z1Z0FBTWMxbmVJS3NhTDctV01mdndTb1hlX2padzZyOHQxNUFLbHowWkwzQ0FxTDUzVnZHc2FNVWxSUk5HVWs?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-11-29T17:42:27.096862+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Метшин с мамой посетил постановку в память об Альфие Авзаловой - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWpwRi1oMGZTNGQ3WGJqY0ZrQUJua2V0d01uVVdSVVNZTGM5UjF4aFEydm8zeF83UGdRbGNPRFZlZVppU1o5RXBLcTZhMlB2amVGYk1rZUdhemMwVEFlOGVUVS1HdmV5dUtpOGd6RVRFeHltUkRqQzJNNHVQSGRmczJ1RlA4UVB5dl9QbExxYzlGNTBzU3ZQNVdqZjBjMWvSAVNBVV95cUxOUHlKN0Fzajk0R1JCN1E4ZGp6V3lDWWFhWEpNdjk4WE9Qam1QWnNObzVUUWN5djNLT2xuT01YLS1DUXdrc2RNQ2lFbEw1dm5OOVVWZw?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "ИИ может взломать биткоин и обнулить его цену — прогноз венчурного инвестора - BeInCrypto",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkx5azJaNFlaX2tWSFhseEU0bnpreE82ZTgteUkwQW5NUkdaLTJ3MElzQVBlN3c0RTl4MzdoRmxiR2JBT193ZVFLQk1ydDBuXzA2eFpPNTVKRGxHZHRyS19MMmhuSWdHSl83c2drQllqZzZ0TjAydkdWTFo2V3k4VURsZ2ZpanV4Q3c?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5"
       }
     ]
   }
