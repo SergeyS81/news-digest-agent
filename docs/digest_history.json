@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-10-30T00:50:42.840674+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-10-30T07:01:12.682291+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Девушка за рулем KIA устроила массовое ДТП в центре Казани, выехав на красный - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlVReTdnbEJwYWdCbHVxYXJKVXRTZ0hKTEVuNV80WEJsOEo4a3Bsa21XYVNXQy1sSDVGR0ZnZmtuQzVwNkZfalJGSjNrT3FoSm93MDlDcWdGNG5JeUY3QnU3RGdzUTBOaHlvX0d5QU44VXlscnlzcmpLalJKZDBwMHg0aWxpaEZoSjRyRXdydEMxakFvQm9CWllLcEJQUWFuMzBMeWlzem8xMnZjVVp1bUlMSzkyQ0Nk?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Маск оценил взлом Binance фразой о нулевом дне и порассуждал о сверхразумном ИИ - Life.ru",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVdqUkFXaUd3ejF0amJSYjRQUlBpZzJ5cTg2X2RZRV9tel9BYzhMZFVnMXZwaVhuLU05RjRmZHJ5V3ZSc2w0VFpzRXZHQzhiOTY2NW9NcDlOazN6QVFfaTkxWmp5eGQ0R3QtcjViU1JvdXlSTXdkbzBXUjVZSEdWb0xoMDQyYUlidlFfZXZ6Z3Y5LWp5R182c2tWUkI?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-10-30T14:01:54.502158+00:00",
     "sent": true,
     "items": [
@@ -1381,5 +1360,21 @@
     "run_at": "2026-11-29T00:29:54.754416+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-11-29T08:39:21.709407+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Медсестра из Челнов написала песню и сняла видеоклип ко Дню Матери - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb05nOXRraksxa2U5N2JwQVlWREoycnM5Y0x1TFkxZWtWc1V2UFFLU2tvbmZPS1FtSlBQdlJUSTRRUk90YmlzeG5OS1pucERWaVJUdmg1Zno5dGtKWi1NVHdtbFl1dFRvTXZiX2ZpZWpGMlJkS1I2NnNfbS1wQWpwZ3hhbkNrWnozamY5VTk3ZzJIQkNPelZGSWhINmJmd3E4ZkpjQkI0NEZpby1oam5B?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "10 взломов в день: основатель Binance о новых угрозах - Hash Telegraph",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXk5c2hfckZaS0M1ZFdCTWZyVE9yR1pER0hzQlZVbzduV2N1MFNUNmJCZWdsMHlWTXB0MjhsbnVuekVQbWhob09XR3lOWHdYODdPU0EtejdZQXRKTkpBRHlmT2RXYXZlTl9JR2Z1Z0FBTWMxbmVJS3NhTDctV01mdndTb1hlX2padzZyOHQxNUFLbHowWkwzQ0FxTDUzVnZHc2FNVWxSUk5HVWs?oc=5"
+      }
+    ]
   }
 ]
