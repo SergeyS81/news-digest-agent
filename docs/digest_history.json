@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-10-30T19:15:04.603391+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "QNAP выпустила QTS 6.1 Beta: новое ядро Linux, вход без пароля и ИИ, но без поддержки 28 приложений - Hardwareluxx Russia",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdlJmY2ZBTUFlSTg4LWFHZEtXc0pIQ0xZV25Va09mTkFoNUdpVmZQam84MnNBazNDNEFsX2xmM1REcnFfZTc3TzkzUGdJYjlUNlFsR212UXE0UGNUV2U4SmVPX1NSSE1UemN2OEY3N1lhRUVZM0lfX0JHSTc4UlFGVERyenBVVk5KZVdFVEF5dUh4MWFySzNWMFhGMS1EN3NVNW5JUHVkbVFrbmNpTWNYbTNvT0E5TTRaaWxCMnpzbmJ5TmNIY0xBWW9ZNnhpRTFTZlhDYW0yMU9weW5YdFROQnVpdFg2TTBRdUIwTHFUdFpFd2NOMHlvVm5HX2lpZG8?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-10-30T23:40:01.339012+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-10-31T05:26:30.682114+00:00",
     "sent": true,
     "items": [
@@ -1384,6 +1368,17 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-11-30T00:00:13.588614+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUdJQnh3YWdwSlhUalhNT3RVdVJmamprVFRUdFVKQXFxSEpjU0JVNEYtSDFNQXREcUVsRE4xUWVOQ2h1RFhXaWVOdlU0amtCa1k0MkVmZXdmajlpdFBjWElKZjRqLVlucF94NWVHV0NkSmRrWFYtcjlLVFFNZHpQc3lGWUdydUVXT0JBWl9MRFNGR0Fnd2h0d2hiSWwyUkRRbEVLVWd4VHFDMFk?oc=5"
       }
     ]
   }
