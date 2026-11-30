@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-10-31T05:26:30.682114+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Непрофессиональная жалость: как чужое горе застывает в сердце журналиста - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejRQLVg0Wm5ZMGsycXBmTnlPQVlfY04ySmNMc0NwV2kwNjk2WlR1MUlyZDZ1YkxqcHpXT2oyUXNpRE85LWg3OXU4TURzdnBmREdRd0FjUFpKTFB1UDRmVFBmbGxkLVVWWHN0TlNIdy0yRlhQRm1GeWQxZlN6YzZrZXBiSjJrZC1qYzBSQmVKeFA2M0w1NHc1cVkwc0JVZGk1ZFZXeEJWTm5NQQ?oc=5"
-      },
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "«Назрело давно»: в Казани нашли «хозяина» для 3,5 тыс. гектаров городских лесов - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeS1zMXU0QXdhYWZJTkJ0RFc4TFR3M1JaSnZPdVR3ckk2NE9GbDZXdWNVSGFDVU5ZT3lGaDNETTV5VWlkd09aSGtGU3U5NXdEUGgyV1Y2S3hoaFVYMGZhWEZYRHBJOWFHel9iZHUxYktmVmVtaVJMRlJoaGdqWFBUbGtMX3BWVE8wS0E4MG5Zb1REekJUNEQwWTZqbGVJLXllQm5QT2ZhXzJhS2Rtd1Yxek1IUHVFcDhJRVE?oc=5"
-      },
-      {
-        "topic": "Значимые новости рынков",
-        "title": "«У нас порядка 1 миллиона бухгалтеров. Когда их коснется, начнется если не паника, то…» - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlbmFpU05HVGpIZDVkVkVwbW5MM2Vfd1FDTlFHRS1vTS1XX3lsQUZ6YnBvZTRKaGFfczFMUFBVSEFQQUtZZk8yVGVvVnBVMktzay1udFc5SGrSAVNBVV95cUxQdlhiMDVEOWlBa1ZCYXBTZzFfUUlsWm82LWxFOVBRampBS0RqVWtFYWhQWFBzenFfNTg5c1FnV09KdVcyTlZGdXl4LXpwTnAtTm5uYw?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-10-31T12:14:16.107301+00:00",
     "sent": true,
     "items": [
@@ -1379,6 +1358,22 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond - WSJ",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUdJQnh3YWdwSlhUalhNT3RVdVJmamprVFRUdFVKQXFxSEpjU0JVNEYtSDFNQXREcUVsRE4xUWVOQ2h1RFhXaWVOdlU0amtCa1k0MkVmZXdmajlpdFBjWElKZjRqLVlucF94NWVHV0NkSmRrWFYtcjlLVFFNZHpQc3lGWUdydUVXT0JBWl9MRFNGR0Fnd2h0d2hiSWwyUkRRbEVLVWd4VHFDMFk?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-11-30T07:59:30.200894+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "OpenAI releases proof that the polynomial Hirsch conjecture is false - Pasquale Pillitteri",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkNGelU2ZHI1RjFlcWtCMk9TdDhtTm1VVFNQQmVoQjU1cl9SeDd0Q0tLc19idEF5dWVOelY2bGNNa013WTQyTnZCQURyTDVLbm0waThWQ0xNMmhmSDlfN183WDlxQmljQVZNVWhiREtXWWxBZVhGeWRjdWQ0enl5Y3JwQm05VENLZWpwMDNR?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Российский центр в Афганистане опроверг слухи о запрете женских имен в медкартах - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON000VTRpQk5XVnJjN1ZoTFdoNUZuanFzYVViZTZiT1h6eEhFcDhxWjBxc3hwNEg2U0ZJdzJDU0dkVW5ZRnZwSUFTbkdyTzFHb3FsMjhmdXIzQ005bUVzUGFkQjBvQXVJaXJXZkFzYldtSXN3aEVRWXNkWkVFTXU0d1l6M0x5OVZ3bXVsQXQyaUVsX0w2TzEwUkpBUDlvci1qUzJKM0s0cGZ1M2pLMV9ZZkpGc1QyOTRHV09KMm1R?oc=5"
       }
     ]
   }
