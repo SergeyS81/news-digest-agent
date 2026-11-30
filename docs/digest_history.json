@@ -1,37 +1,5 @@
 [
   {
-    "run_at": "2026-10-31T12:14:16.107301+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "В Татарстане следующая неделя начнется с сухой погоды и плюс 9 градусов - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wdWloNW95X2dmT3hvOEhuMXFDN3ZmMGVjSzlBcmt4ZkFNblViWFdKRTRfbGR1TlRXalg2eFMwYWJBbnRRV3N0NTFZd3dEbURnak02c9IBU0FVX3lxTE94YjAycXdpcVluVkhuTnppUTg1UDFFbDlhSlJJa2EtaFpmZFU2RnFlZ09CT3ZGVEY3eW82WUxRWXdQTjMtS3ZFM2h6U0JEdkczNGhn?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Chainalysis взломали с помощью ИИ: детали утечки - Hash Telegraph",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGtoZ01QQThxX1NaTDJwVnF1TnhJT3QwY0piNDYwcEQtUXlMYTNtbk1vRjNsNS1xRDVneC02Z1F0TWJ4aGxLdDlnNFBqOFB5YU5ULTQ4dGtBdEt6dEk4MndZZk1KaDgwVVoxb3ZuRHE4ZGFoaGsxbU9yTzVrTXdtVVlQTkVyWEUxcV9kOGQwZlgzSFdTbms3VnNFdw?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Правительство продлило запрет на экспорт дизеля до февраля 2027 года - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OaUlsQ1AwV21ZQVl5ck9wQTJTXzM1Wm9BRmVFcmsyMFBPdE1NR3FzNWcwcEVLa2hmamVMbTIteE1oa0NNaDM3WDNONTVlcXRHYVpuNdIBU0FVX3lxTE8zNUs1NHR4SmdBZlFjTzloaHVJVmxoV0ZqcnVVSUZ0ZWJKWHJBUFpnNEotRHNjd1B5bnpyWkZwZDJBb0JfOG1vcVZiSk9obnM4a1dB?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-10-31T17:40:00.455703+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Microsoft выпустила Mage-VL-Cowork, агент на 4B набирает 66% в OSWorld - Pasquale Pillitteri",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1l4MFB3X0VQVExJUjhLUWp2Q3dkTjhTUl9ybVpuMlY3eFR1WHFleVVJUlpPR0NBOVFNcGxWbXZkYmRvRmdQVnJaN3FwOUNHSUhKTFAtQm54bGgyaVlMd0x4Vnp5MS05anlibkdHbHRYTG4wU1hLZUlwUWNxaGFvQkFUMV9uZmNXSjA4Nk13?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-10-31T21:26:20.174509+00:00",
     "sent": false,
     "items": []
@@ -1374,6 +1342,17 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Российский центр в Афганистане опроверг слухи о запрете женских имен в медкартах - Татар-информ",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON000VTRpQk5XVnJjN1ZoTFdoNUZuanFzYVViZTZiT1h6eEhFcDhxWjBxc3hwNEg2U0ZJdzJDU0dkVW5ZRnZwSUFTbkdyTzFHb3FsMjhmdXIzQ005bUVzUGFkQjBvQXVJaXJXZkFzYldtSXN3aEVRWXNkWkVFTXU0d1l6M0x5OVZ3bXVsQXQyaUVsX0w2TzEwUkpBUDlvci1qUzJKM0s0cGZ1M2pLMV9ZZkpGc1QyOTRHV09KMm1R?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-11-30T21:17:10.778111+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Anthropic delays launching its latest model - Business Post",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmVHOHFOMGdyejZ1a1gwTU9UMUMteXNHYTRvQTQtOFZCYnZ3X0txVWlGMXpXZ1ZPeUJKVG5FTThUdm1CQ3ctaVJTcjAtaVN1ZmYzSHNqV1NmUEFibmVwZWtmQkFMWE84OWxSdGhaUGwwM2haTFdiclpWSW1oMTFfV0ZneVpTNjJPTlE0RkxGb1g?oc=5"
       }
     ]
   }
