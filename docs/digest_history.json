@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-10-31T21:26:20.174509+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-01T01:01:46.450234+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-01T07:26:01.656409+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "«После 80 лет я совершил революцию в одной научной дисциплине»: юбилейное интервью Кева Салихова - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43X0taem1xWE5faGRJMW1jWlU4RENkRVJfOG5RQi1QY1prNUxnN1NDUlZUMjR5NmI4eUY1Ync1OFp4cmt0ajUtRDFjZ0wyemZqZUpoUlVTTkPSAVNBVV95cUxPU0lOY0FSWXBSRWp0VlRUUHFnN3pNT2UwdzJCX1k0azVQZzFvZXZqczVyd3hWM19EcGpqc3Z0aVROYlB2QmtWTjFQSlAtRFVlY0J2NA?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-01T14:59:31.802142+00:00",
     "sent": false,
     "items": []
@@ -1353,6 +1332,37 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Anthropic delays launching its latest model - Business Post",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmVHOHFOMGdyejZ1a1gwTU9UMUMteXNHYTRvQTQtOFZCYnZ3X0txVWlGMXpXZ1ZPeUJKVG5FTThUdm1CQ3ctaVJTcjAtaVN1ZmYzSHNqV1NmUEFibmVwZWtmQkFMWE84OWxSdGhaUGwwM2haTFdiclpWSW1oMTFfV0ZneVpTNjJPTlE0RkxGb1g?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-01T10:45:19.483617+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "«Сибур» создал в Татарстане собственные ремонтные мощности для нефтехимии - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnN1Si1JNWtMSi1wQ2pZUTVPem1jenRLOFh0bjluYTQzMF8wSHg4Y0lxekdrT1AwTEwwbzFtbXZzbVpic1dOU0ZOeVBjTVl3Vm1LZTZhNUZJeU5wRk9HMjY0eTR6elk2Z3FtMFBKWlNXdlJHcmhod1VtcFpLRkNJQlVEZ0JQOTRBOWFKaE9DRDFsejhuVm8yb3p1RDNOX25yUk80NTVhckphWUR5NXdXdl92by05UQ?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "ИИ от Anthropic нашел способ взломать один из самых сложных стандартов шифрования в мире - Русская служба The Moscow Times",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOGYtT2RWdFZha1dOcDlEWFVzcUFIR1NtNW1QY3RMNklpc0lOM1hjQjNDcjJaSEd3Wks0VWEzVzNvc2habmhFVjZ1NHdtTmlhTGNlbUJZSkJtT3QwN3d5Yi1Kd0tGd3BoamFRdTRwdU50LUEwRjc4VlQ1QnpKUlRPcU5VMUVVR1ZxQ0ZZN05GTGFqZnBpN0pRdmVjLU42MnVYQ2RfY2s4bGJ4UG01N05SMkZnQXE3SVVfckRRag?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Обычные нейросети продают в даркнете под видом ИИ для взлома - Компьютерра",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmFUazd1ckt2SWwzanYyaDBPZVdMcllVaWlkSHFNZkt1cF9XTWlieThIdlhJSHExZFVpTVFaZFZzQ3FTeHZRUE5YNUpUSTRvWk5fVUtLMHpfblFLVkdaUHZXRVRlY1JHX3RCZjI3Wkx6MXQ1YXBJU1B5bzdGZHpqVjZobEtwWUFOQVBLaTVHb3hGcWVDUkowX0owOENnUQ?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Roundup: Wi-Fi 8 release schedule advances, Korea upgrades 33k buses to Wi-Fi 7, Segra launches managed Wi-Fi 7, Cisco teams up with OpenAI - Wi-Fi NOW Global",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZlhmbnFGV3pHY2pDRlNiLWQ1ZmJuQUpqN2JjclYwNm8tZHRrMnhSTDNJaE4xTXlWOE94YnlURGtUQWswOFdkLTlZNDRiQ1lCS2hCcmdOZEhSbHAzRGxYMEJKY1ZKSkx0WnZTVmFIQ2w5TTNHSTZYUmw1UldINnFic1plX19SVTRuTmVPSVhNakNMSE5EbW03ZHNpTWVHSnlYeVZOa2QwM0NueUE3empIRW5meENva2VKeVhNX002Qk1rbWpjSEhNSl95R2V3ZklmOVVpa1ZfN040aG1GejhuSHMtNlVJZnRMVjVfMjJtbWZHUmpWZGItaXppbGRkeTBlR1E?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Канаду лишили еще одного мирового турнира из-за запрета пускать россиян - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wU0MtWDFtbTVBNE1acXBHSnBCdEJmNmdMZjRVaG9zZ1pOZzY4OHVEU2tFUl8tQ0JlNGZaWG9vZ1RUOUJKRWhYbTY5Zkt0QV9yM3hxQdIBU0FVX3lxTE4yRlBQZy1zMGd5eGx3T1NpYXJ6cFNqZG5CakNTUjgtNi1HdnNCWENOU2s2eG9mbFp0RHpySTVoMjcwbHpKSWVzaEVIdE1GWG9ZVXRv?oc=5"
       }
     ]
   }
