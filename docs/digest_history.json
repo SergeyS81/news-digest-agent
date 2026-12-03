@@ -1,57 +1,5 @@
 [
   {
-    "run_at": "2026-11-02T15:37:48.264594+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Татарстан подарит двух жирафов Московскому зоопарку - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmemdSMXdTVWlLZU5WZHdGUUZhTE84U3ZHc3ZQUkhJWkRCOEQwZlJwSWtlQUhQb21ISjcxVkd3Wk1MQ3NwdGdXdDI4NkJWZjJISW1WS9IBU0FVX3lxTE1lczV5UGxnSUc0Yi1mWGtyX2hLX2pBNnJwSXlNVHczTi1PTVBnRjNLUERFazg2a2xjWF9CNVpBdERpWGR1emRNeHRJQkNDQ3AxV1Yw?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Три часа на взлом: ИИ-агенты могли самостоятельно атаковать российскую компанию - www1.ru",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeEVSdkdUb3BIbUFidWhEbmk1QkNMaWZCMEdXS0k2T19zMmpLUTZuQnFTODJ1VjZIWFlhMmlGZGhkcHVtcndoYUxyZUtQM2ZVMXV2TWNVR2tWLVRqSVJRZjdudmRoRzVOMXE5Y2JyaDl2aUJnWFVkZzk3UjB1U1pJUFVUX2tXdkxTWVl4N01oVExNT0p1Zk1ocGplbTVKc3JxVUpXR2RuN0trempndV93UDMwWllmUzjSAbwBQVVfeXFMTmlKeExmMmRQMjBsWFNhUjdDa1RaSzFxNWhnU18zY3VKX1p2cTF4LS1ZdjdjRlhyajFfcmtvNG9SQUxIRWFfcVUyZHFtc3cwZmJoRWpBQXFGeFN1THBBdUluQTJFbFhpaGVlY1ZHcElFN0RXTFNqRDlqbllYWi0xX0FYRF9TOVd1ekhFNGZqNlNoMldXUHNSVGI5N0hmb2o1cGZQN2dZVWxUUTZZUnRMajlFb1FYMzZqalVUeF8?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Stocks rebound as oil prices sink, Anthropic releases Q3 financials: AlphaCheck - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVHBUcTNsM3U3T1MydjFBWU5TVVZZS0RHbkVlZjIweHVhT1dwdTFBZ0lJaE9WbGFQeDdWQkcwNE5ma0J2T0E0TzZLaW1LVHdzeE9VNXVwbThVQ2J3MkdaX3MwTFJKcWVPSlA0YV9HY1BQdUxvaE92ZHRZOGN1cTEtVzBvVEV6YktORXRwR3YydDMzTm5Cai0yVEJ1YU03MFo3Q0RQYkR6WTlHNUVGTEg2Z1NmUEZzSkZnU3phdzg1aDhmcWJad3RBdUY1dVdTTm5yY1RJR2J3Q2lmcVE?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Свечников сможет въдюехать в Финляндию с «Каролиной», несмотря на призыв финского МИД о запрете - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12dFpxZENLN0ZLclduSGJ1Ylc1eEhIV2hfbDZUaFF3TTdkUTdHQWFVaGF6OVdyTnFLdHMyZU15YnhPY3pneU1scTZtd09vOXNHSHMwaGI2b01rODg?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Свечников сможет въехать в Финляндию с «Каролиной», несмотря на призыв финского МИД о запрете - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5QkJyb0NiazVzOVAzWmRWMXRvd3UxVVRNQnZCS09RRVRWX3Y1MDFBUDlkUEtrWXpMVFY0bjVON2JJMkdlQ2dUN25VMlFhSEtJRWZYMDU1TQ?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-02T23:26:43.598846+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-03T06:36:48.891186+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Стала известна причина смерти девочки, которой стало плохо в лагере в Бугульме - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXdDUk5sUjlGQktUSmpCZzlhaWtWdFJQdlJkeHJ2YjEwYmd2b3p2MDBtZlRmWU55WWZPY1JRWHIxZnJCckxzcnZHWmJyUGdIUkJibm5vM0FkVU11OWJraF81NFZtZ2NabUxJWUxhNnVfcTZweXluNUxlYWxfaVRub205Sl9aT3poZ3NTSzFWX3JiYURrVmFvUVA0bklfaUd5c3VGOHdzSk5GMklOMlhyT1p1Vm4wSVdw?oc=5"
-      },
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Академик Кев Салихов сегодня отмечает 90-летие - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3BRTVByNHEtOWZGc2VEM3dpdENVUXBTRFJrQzRFRF90M0w3aWlDUmt5RDdzclJRUnEtc0R1TlNSVFd6d3lSM0ticEVaM1NWRVZqVWkwUEl4RDkwc3lfRkwyRjlMQXRPZXE4RmZLazU4bEp2NnVHNzRTdmdPU3k2MTJqelZ6RGdsb0JYQkRlZ2FWUQ?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-03T15:00:28.693649+00:00",
     "sent": true,
     "items": [
@@ -1347,6 +1295,27 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Google DeepMind Releases CellGemma: Three of Five Ranked Drugs Raised GPNMB Protein in Thyroid Cells - Tech Times",
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd1JJaXNldTJndzRHOGQyc2xNZjJNclBsV0ZMbnoxbTR5OVYwQlBHT3VUNjY5NFdIMFEtS0dWS1lEcUdIZlRmOFljUGlEaXFLd21uUUs0MnlwWkhRX3JrRGhPVTM5WjlaOVhaZk1IMDhTejZEQ3NyMmRiMU03NXFsLVE1em41a3prTm84NUJYMHNlOGcxN3otM2s5NnlaaXlmSzUwNHFCM2FSNmszSDBnN3pkRGpGajF3c1BQeGRXVHZyVjktY2pMaTd4MDc5RWZ1YVR3d3hTUHctdjFSa0xOYWVR?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-03T11:23:07.635146+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Врачи РКБ Татарстана избавили женщину от хронической боли в спине - Татарстан 24",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmdkcnhCWDBQZmtuOW96U3gxbXE2TWlRNXVzN2ZzNzdBLU1id3k2WXg5ODAxUzhNNFVmUENIcU5IU29RN2RUb28xSUZkTnpzQl8ycmRnSkE3ZV9HWnZ1YU4xVGF5RDk1YzdrcWlyRmJubkFlSENZRGRLS1JQVkR4TGNsc2FQSVYwTEdmRklvVjF5XzFqU0VzWG1QMFRtU2hDdVJhVjdhcw?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Глава Роспотребнадзора сообщила о случаях заболевания новым видом коронавируса - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjVRSjlqdzlJVWF0aUNkQWdiQThmb1hQblRhdHh0QWRUVWN6cmxFRWlyQ0Q0ak5DcGp3REJoM2FWR2VUNGFQS1ZHVGo2MDI3dUdHdVFQMHJPSVV1SXBnN2x4VmZ0UUl4ZGl0aVRoenRmVHpSOTNIUUF4S3BiLV9HbVJDazRqSVhCa3R0ZEhsUVdablQ0bVpEQ09PWDNtcmFJMVpaYkpjUUNhWTNHMlAtZlFvVzBXOU9SY01ISlNhcHo?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "‘This is not a drill’: World’s biggest tech companies release urgent warning over threat to the internet - The Independent",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnhMY291RXN6MHgxU28zOEhSeGdnd0NfYXhrQ29XZ2w3VDFqX3J5THNVczZYZnBGczV0SjBud0Q5M1l0OFZFZTNhcXlBOXBiS0gyQnNqOWJxUGJFbjBkSVN3NktvWDlPUjJtb3F3bUxrWkxaNkRQYS1MaDFNSTdiYUd0YU0yTlFOV3JNb1Q5N1VkQ1NQeVNpM2s4UHVNOE1ybEI2VENDVDZIYkNwZEE?oc=5"
       }
     ]
   }
