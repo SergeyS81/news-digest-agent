@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-11-04T09:01:36.974889+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Мужчина спас жену от медведя ценой своей жизни в Иркутской области - IrkutskMedia",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yQURRazY1R09odmZSSE50RmZ1cjZZdlppU0FnbkFGNGxlZWlySXNtclRZQWJkRHVyNGVBMXEySzF0RUdKbE4xeS1lU1Zpdw?oc=5"
-      },
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Депутат Госдумы попросила проверить лагерь в РТ после гибели девочки от инфекции - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHplUnZQbzZuT0NrNVFYM1RFN0NoTTI2RWs3bkZ6SDZFekFKSFRqM3daWHZBOC1XWVVCa1JNV1ZBT2dwUnNaZkZsMUVHdWNGTXhod2Q3MDktM3l5MXV3bTNCSUJfTHYzVEloeUdFbGIwTlBOVk93ZHJQdVBsRW1pZVN6V0VBb0dSeENXTVdxU2tQNGNkajlhYUstN3NOYzlzS040MGFwclcyMHJLbjREdk5BZFVrbExMT1lv?oc=5"
-      },
-      {
-        "topic": "Значимые новости рынков",
-        "title": "Обвал фондового рынка Турции: арестован глава Стамбульской биржи - Мінфін",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vZU1qNUZ2eVZ3NUpDTm9PQlF5cmpQNVpHMDlDajloQ3lnUEcwVkpqYUpzU00wTnl3anNXeEFZZkEwaGdOZ1ZLSGxsVnlyZVZsb0hSTnhR0gFbQVVfeXFMT1JvTmNtSFgzWFVHdF9tZXRUVlppT1NzVDhJdUVmTGh2Rm9qa1BoV3lyRUx0X1VSSlYyR0FfdTNZSDlDQUlvc3c1WlBHc3pWb1MxeXpuZjZVVVJOVQ?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-04T17:07:45.369947+00:00",
     "sent": true,
     "items": [
@@ -1307,5 +1286,10 @@
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNXRnWkI5VTBIbENmTHJaNE1rWHg3a284ZEh2VkhEalZKczF6amV6WUdKOHNDS0g2WXgyTFVaSXR4V19STDY5ZE9aSW13SzVsSkVwekRtVkE2REFiR3E0Z1dNUG8xd2dTYlNrNk9OSV90em9OcktadmhHS1hHWU1DTU1DSlhzclBHQlFydDhDMVJzd1dxemFZQ0RGR0JMaExBWkVWaFpYa1JSTlBhVEg2SW5XdkFmaTRyLXh2VHBXNTNYYnVIa0xOOVkxeXNuOWRmeGt2NkdR?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-04T16:54:32.599027+00:00",
+    "sent": false,
+    "items": []
   }
 ]
