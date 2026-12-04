@@ -1,37 +1,5 @@
 [
   {
-    "run_at": "2026-11-03T15:00:28.693649+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Тайные пыточные Киева, удар по сухогрузам: новости СВО к вечеру 3 ноября - NEWS.ru",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWm5UY2FieW9KRmxTeEl4WHd1TURaU0lTcm95NktoYlkxcU9rYTlNdm5zU0ZWenhqSDcxdm05UVV6TE9XRHJBSTBtYXhlc2RLQ2hPU3lPbWthZmh2XzVvR3NvajNMMnlnYUMzRDh2UFBWN3RTcUZudDB5UGxBcUg3WUgyU1lhbm5IY2MxcW5tdy0xZHU1ZVNERGczVW84UdIBowFBVV95cUxPZHJTRVNmbWNaRFRManBlcHN5U1ItM1VIV0dvQkhwRUVyeFg4NF94bG80VjU2UXpiUjNPdV80VVZ4Y3F5Zm5UUUtyaHVoWTV2RmY2aUJsd3N4TGNQRmxPZnhWcjlsUzJTdHhpbUVQTlJmaXFCYXpwN3pnVzRoRHNRMkxkQ1FLUkpHdERUN01RbkpzRmJpNTBhZjZYMkN1b1poS1hF?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-03T20:55:36.859125+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Google объявил, что отключит поиск в школах, запретивших ИИ - Pasquale Pillitteri",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hUTZCZkd6N28wVU1OVUJwRHpkVFJnX3JHdEZ2ZGxjam12VmpLdTlrWUZ2SUhSUHpoWktvNzNlZzZEVzRCS0VramtFcVBZT1o2dTFnNlFjdnM0eXhxWnNlSWJTQVVXeC1keG9SNXI1dF9DT202VkZYYVczdVphUQ?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Политолог Зубакин призвал искать «золотую середину» в вопросе запрета соцсетей - БИЗНЕС Online",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPQ1MwSFdHRmtSQ3NuZHhsenZsWGlnbE9pNVVUTkRPSGxqMUxQWGE0ZFlSX2lGeFlHd0VzcXJsMko1X1lqWTQyaFVxc254akpmdVBaTtIBU0FVX3lxTE9uYUc1ZG5mQUMxc01xQjBJUDlhVFNEZnZFTzNZb2FlQnk5R1dBVFNjb3hMS2RJMFlzWGRKb1YyajIwbWZmVVY2aGphbWlrZzBoRkZZ?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-04T01:16:04.301294+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-04T09:01:36.974889+00:00",
     "sent": true,
     "items": [
@@ -1316,6 +1284,27 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "‘This is not a drill’: World’s biggest tech companies release urgent warning over threat to the internet - The Independent",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnhMY291RXN6MHgxU28zOEhSeGdnd0NfYXhrQ29XZ2w3VDFqX3J5THNVczZYZnBGczV0SjBud0Q5M1l0OFZFZTNhcXlBOXBiS0gyQnNqOWJxUGJFbjBkSVN3NktvWDlPUjJtb3F3bUxrWkxaNkRQYS1MaDFNSTdiYUd0YU0yTlFOV3JNb1Q5N1VkQ1NQeVNpM2s4UHVNOE1ybEI2VENDVDZIYkNwZEE?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-04T07:48:51.919845+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "В ЕС обеспокоены тем, что не получают от США полную информацию прорывах в ИИ — Politico - Независимая газета",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aNUlqWUY0bkpURWE2dG5oWmJ1TElUVVBQUnl5TDNMU05zMnJYc3NRTnNoMV9UNm1OX1EzcVRwTG9QWHhMd3lkbmZR?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Intel выпустила ускоренную версию профессиональной видеокарты Arc Pro B65 - Компьютерра",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHdsQ00xSnVNbElnRmJGV3RwU2lJNF9xbm1HZjQ0dWNYWVc1YlZrVjliR1Nvcktkc2V6QjRsQUotU2FiUVlWREdEWXFEVklZUDdkcFRiRlJVVlZNaVhiU1V6T1FsekZnUnQzSlY4VFJUNlVnQ25zRWxiNkZJeUhGOGl3LVk1ckxVQzlWUmVUZFlFdVRXU1g3T3dXaTBvck1ucmgxYzZBR0g3c1Jw?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Пресс-конференция о республиканском проекте Республики Татарстан «Физико-химический прорыв» - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNXRnWkI5VTBIbENmTHJaNE1rWHg3a284ZEh2VkhEalZKczF6amV6WUdKOHNDS0g2WXgyTFVaSXR4V19STDY5ZE9aSW13SzVsSkVwekRtVkE2REFiR3E0Z1dNUG8xd2dTYlNrNk9OSV90em9OcktadmhHS1hHWU1DTU1DSlhzclBHQlFydDhDMVJzd1dxemFZQ0RGR0JMaExBWkVWaFpYa1JSTlBhVEg2SW5XdkFmaTRyLXh2VHBXNTNYYnVIa0xOOVkxeXNuOWRmeGt2NkdR?oc=5"
       }
     ]
   }
