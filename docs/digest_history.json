@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-04T17:07:45.369947+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Власти Казани рассказали, зачем городу тропические растения и как их спасают от морозов - БИЗНЕС Online — Новости Казани",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4dWFCT21EanZIRWx1QVk5TVpZcmxMWTRBNkpDbTZ4NkZEaUluR0Z2Zk9mTlpjWm8xZ1V1UXhrMThqOXhna0ZSRldZWmdGbm8tWndoUA?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-04T23:34:56.444255+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-05T06:33:04.597087+00:00",
     "sent": false,
     "items": []
@@ -1289,6 +1273,11 @@
   },
   {
     "run_at": "2026-12-04T16:54:32.599027+00:00",
+    "sent": false,
+    "items": []
+  },
+  {
+    "run_at": "2026-12-04T23:50:23.507734+00:00",
     "sent": false,
     "items": []
   }
