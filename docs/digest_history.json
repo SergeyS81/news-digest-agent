@@ -1,31 +1,5 @@
 [
   {
-    "run_at": "2026-11-05T15:23:07.048202+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Вирусы для доступа к экрану, работа на удаленке: как обманывают татарстанцев - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2hxSkZIV1U3RUhUS0FzLXBDdXV1REYxVDVLNFp1c1V6Q3V0VDB5b3JTcy1mOGpXUk8wV1Zob1h3dWtOU0VQMzlqbmVKNjVoN09rcGNPM3UyekVhYVhHMGhYUjNhRXVOMmtzdjY1X1h5MGkzNlhDMWhRYl9Ld082YXduVnU1ejhVVkFTeUpWanROanJhbjRyc0NvZWxyRmdGY2VPczl5dDRaS3N5a1VlcTJUcTg3X05W?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Новый выпуск «В ритме ИИ» о разработках и технологических прорывах в мировой кардиологии - Сеченовский Университет",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWXhTVmRCeExEcU9rbllBZmRQb1JialRBRS1FNmtiTnpQeWY5WW9BV2VkMUdxeVN1dkFQanBDZU0tRW1lQTJndGcta0xtTWNuV0VxcUxuNjFyM2tUUGhUX2N1aGI1UGxieF9oYi1XRkdWZ0lUcUR6NG9OMVhLWVZQZGdTOVlCX2w1RTkwU0k5RWNzVnREbk1TZmkxR1g1eEt6QTM5Z1ppZjB2Z0ViWGtxY3pSOXd6andST3ZRMmZCMmFuek1t?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Polymarket Odds Today: GPT Astra Release, Apple vs Nvidia, Lions - RG.org",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUk85bGxlelBzYkUxc05FLXBMUExmaHJnSnlQUjdUMGgzRGRObFBlY1hXc0poXy00dFVvRFpXckZUZVl2UGFHaGhmd1FBb3lWc3lZU0JESHFoN1dNUVZrbE9WSGJwUmpTUmc5VWtFUmpOMnhjYUgyY3hjaVZnR21yazZmZ0hCN0tkWGExOE1pNjg0Z0dxdzZzTGVtNUxreGJJdXp5dHdyU00yMTg5TXd4VFZUdw?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "OpenAI Astra 6.1 Release Date: Latest Odds and Timeline - Action Network",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55SnRLQV9Qd1dnd0lnMlY0c2VUbURlSGVjU05QY0oySUUxYkZsVUQ0WFFDQ2pBbXFuSmVwTkgyNjNiRFl0UnpvVmoyMGJuQjBNUEhGZTlTTkxtWFlJNUhrSVRiazFVNVZUd0lhbjlqaUJjUQ?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-05T21:56:08.296325+00:00",
     "sent": false,
     "items": []
@@ -1296,5 +1270,10 @@
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3ZTX0dxTE5GNThsUW9uWXE1SzhLYU4xLUw5d2R4azd3WkxIdXVNMjFIVVAtYU5zSWZ3RVJZTUJEbXZmWF9tWWwzT0NfQnRnaXJEeEw4eWc0YjN4LVlGUW9sSzVSLTI2WU1yREV2aktpNzNDd3hTRHhpMWY5RGwtdGF4QVpid0RudGxXQ0paam1NYTJpdHFEaW52dUFvN1ZZTXBleXdvTUZVeTRIU2tiR0wtdm5Wc3c?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-05T17:05:17.495247+00:00",
+    "sent": false,
+    "items": []
   }
 ]
