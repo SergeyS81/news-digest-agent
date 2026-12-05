@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-05T06:33:04.597087+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-05T15:23:07.048202+00:00",
     "sent": true,
     "items": [
@@ -1280,5 +1275,26 @@
     "run_at": "2026-12-04T23:50:23.507734+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-05T07:31:14.069440+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "УФАС выявило нарушения в закупке «Главстроя РТ» на 105,8 миллиона рублей - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45SUFGNmxlUW02THBpVXZtcHlleGVKOWRzaGpmdEhydWNPYkxyQ3lmM01OS1ZKYkVfbDd4UzAtVlBGSi0wbUJYSkJDY29jZmpua3pQTQ?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Умер основатель группы Dschinghis Khan и автор музыки к Moskau Ральф Зигель - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEFSN2kzZUZxSVJFcVd5bjZHbTc0bTQwZWxPekdrQ2ZsdGpKTlA0VjVjSFVhQ2o3Wm1mSm5DaVhzbG1zVUowRlJEemxxYnd1QnZaLUgtdHpCTzl0UzgzbFYzUGpwOS1oZjJFdzdnWVgtTE1tQlhUWndKY1BpVkE1TTRua1FjN21vY212T05oZmtxN3RJMVo2d3l6Q1pVUTdTNGdOZEFTV2hodnFVcUZLTnpBUQ?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Регулирование ИИ в Волгограде выйдет на новый уровень - МТВ.онлайн",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3ZTX0dxTE5GNThsUW9uWXE1SzhLYU4xLUw5d2R4azd3WkxIdXVNMjFIVVAtYU5zSWZ3RVJZTUJEbXZmWF9tWWwzT0NfQnRnaXJEeEw4eWc0YjN4LVlGUW9sSzVSLTI2WU1yREV2aktpNzNDd3hTRHhpMWY5RGwtdGF4QVpid0RudGxXQ0paam1NYTJpdHFEaW52dUFvN1ZZTXBleXdvTUZVeTRIU2tiR0wtdm5Wc3c?oc=5"
+      }
+    ]
   }
 ]
