@@ -1,15 +1,5 @@
 [
   {
-    "run_at": "2026-11-06T17:54:13.768369+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-06T23:01:33.111911+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-07T02:43:17.834258+00:00",
     "sent": false,
     "items": []
@@ -1269,5 +1259,16 @@
     "run_at": "2026-12-06T17:00:12.540107+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-06T23:15:54.164544+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "СВО новости: карта СВО, события 7 декабря 2026 года, переговоры России и Украины - permraion.ru",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEw0WEQzNk9LVENRY1R0R1RwSmJEcFVJODcxM2FENkJqeXRYT0pKLWp1c0V5S3ZQMUlsc3R4NjRKZXpKVC1PdlNwaFF4Rk9vdW9TSEUxeTBWd0pBS2pCd2xteS1NMUE1R3dJVzJpSmJJekk1Y1hiSDU2a2IzdzUyOFZIbWc2R1BtdUNkQkVaZUdiZHhGaXZrMjNJZ2lvY3F3ZnVKWkxwRnY?oc=5"
+      }
+    ]
   }
 ]
