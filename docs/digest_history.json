@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-06T10:43:38.510278+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Итоги Kazan Digital Week: как ИИ ускоряет работу и помогает сотрудниками преодолевать нештатные ситуации - Пресс-релиз.ру",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHkzdDdHdk9VbEJpUE45RmJKQk1DTHF0NjdRM1J0dERGa1lIYk5hSE5DM3AzWnZjdVQ1TFRsSHYxd2wtTXBiejZ5a1hrUDlBUFdaNXJvM014eUMwNzJ5b1hCazlNdy1YSFNubFVMR1BSYWJtRTdIbUJ0MmJhdldoOGZPMUJFejVIbUE?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-06T17:54:13.768369+00:00",
     "sent": false,
     "items": []
@@ -1273,6 +1262,11 @@
   },
   {
     "run_at": "2026-12-06T07:18:25.431140+00:00",
+    "sent": false,
+    "items": []
+  },
+  {
+    "run_at": "2026-12-06T17:00:12.540107+00:00",
     "sent": false,
     "items": []
   }
