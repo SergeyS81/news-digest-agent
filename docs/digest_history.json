@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-07T02:43:17.834258+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-07T09:56:32.971968+00:00",
     "sent": true,
     "items": [
@@ -1268,6 +1263,17 @@
         "topic": "Мировая политика и СВО",
         "title": "СВО новости: карта СВО, события 7 декабря 2026 года, переговоры России и Украины - permraion.ru",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEw0WEQzNk9LVENRY1R0R1RwSmJEcFVJODcxM2FENkJqeXRYT0pKLWp1c0V5S3ZQMUlsc3R4NjRKZXpKVC1PdlNwaFF4Rk9vdW9TSEUxeTBWd0pBS2pCd2xteS1NMUE1R3dJVzJpSmJJekk1Y1hiSDU2a2IzdzUyOFZIbWc2R1BtdUNkQkVaZUdiZHhGaXZrMjNJZ2lvY3F3ZnVKWkxwRnY?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-07T07:52:56.823479+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Авербух сравнил запрет для фигуристов в Финляндии со столом без ножки - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3pkTG9yNkFmaVVuemh5Z05qSXZKbGYwWHl3YTFEdDhMeWpoWm9iaHh1V2VaZU5jbEpQMXRVajFESjNvU1F4VG5ZQ1BVSVFjdzA0TjQ5a3JwOVZDRXRWOGZycWpnV0wyM3FMMXBMeEVybmJBdmdUNlM3aThDS1RZd2lBOGhiSjdId3dZQVlFakNUbk0zVUZxWmFsVWpXNGpJWXBjaDZaZzgzY1ZGMWJscmFB?oc=5"
       }
     ]
   }
