@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-08T00:28:32.675719+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-08T07:13:41.562150+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Россияне смогут установить самозапрет на звонки из-за рубежа с марта 2027 года - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTRNbF9YQ2NRenhjcVVVbTN5WU9jbXl0WEZXaDJhZTJoelMybzFKcEhKUWItdEFXaTh4RHEtUVQtQzdPb1FxWUpjQUpvbmxuSUgxWHkxYVBkY29vb013ZktvbGVHRHhqVlhFN0tENGxEdy1JM2tGQVNWdllhaWh6MEhRRGR6dFA5a2g4dTA2MzRURkc1clNzN0FuUjN2amRGVEYySmhvR2hKT2dFNkRCX0JkeW00M3MybWhV?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-08T15:03:19.136188+00:00",
     "sent": false,
     "items": []
@@ -1259,6 +1243,37 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Генсек НАТО предупредил, что ИИ может взломать шифрование альянса раньше ожидаемого - Вечерний Санкт-Петербург",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXJGMnJ1MjhnRE5hM1AyRUVFWXQ2aUp6TWZYdnV5TTYtaWxtUHJnMnhqMG9YcFcwbG9sUm0xSXdDTUxZR0VORTJoTUhoU1dRTVNjbVFTNDJGejBiZEdLZERJMVVfeGNDMHpiaHFDV2l3VUNOU19UcG5WSmVabGlkbi1lbGg3VWZrQWExN2hiRjBtWk4wQzA0M2MzRERIcmIwTGlsWld1MXRDemRkaWVVa3FXbWZUYl9iNzFzMA?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-08T07:36:46.759721+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "На новогодние каникулы в Татарстане ожидают 200 тыс. туристов - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2o4U0h1VngtNEpBWnNYdFF1VUQ2Q2VoczZIWk5YQ0R0eGx0cEx1bndmbGVueGd5ZVBpUmEwLUZVWjU5SDVveWdKV1VUZl90bG5Qa0VqY3lYMGdiNDFmNkN3aDkxLWdWQ2MycTRKNmN0eGJqUjBoTG1sNldrNFBKQVZ2UmhrTVJwWUlsZE1Ba2hTNml4S1RPaXZyR1AzSTU2WFBHTw?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Жителям РТ рассказали, что делать, если продавец не отдает квартиру после оплаты - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaWR6eVJkRGt6TEZxX0d1eGo5V2V6TUZVcUlkV2ZnQmZDMDVPYzI2Y3RLWVo2X0NwclcwTEtiODRqcmpvaW1KY2d3Y1ZSOTdDU21RZmg3NWtWTGZURHh1NXNUMWN6T3Z2cV80ZVktUGJWSmJHRzJrRlhVT3J1elZSeXUwMTd1cUs1Vl93MlY3NWR6SUk1N0VMdVhSb2pLRXViSGUyWG5OTUM5YnZhbm5rbXM4SWg2WWpzeC1n?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Глава Альметьевского района: Атака БПЛА сегодня ночью была отражена - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFMtc2JfNmZxWXZHVERvdEFEbWhNZ3ZnbTBxMTNoS2JWV2ZlUXpnU0ZLbEtXQ2hpQlZvclhJbkhPLVNKTncxd1dCMEV0MExQUFpIS2c3b2ZwMFB6T3V1czMtaTl5REt5THptOTJSOFUwN2dXU3lYNld0bVlja0R5cG9lTXVTTDZCckZFWUtUME5DMW4zUUtJWlRlS3RrTVV2Mnh5R1Bncmg4UQ?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Дело бывшего мэра Нижнекамска Рамиля Муллина передали в суд - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzZ0cU5vdGpabkdOUGg3ajRGcHJMd0s0RV91eVpBUGM3aTNCMjZ5d3l6TW82Rlp0MENtU1dOc1FYQmhPRmJWdmhWN3NHWU15WFJ3LURJbURHQVJUR1E5LUx2LXdHTHdRX2N4UFNma09adzFVV2pTV05jQ0tkVDk5WVA2azJwdGNhRU1OUzFuTzBFcm9OY3RBWXZsRkZrS284VXB3?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Рютте допустил взлом систем шифрования НАТО с помощью ИИ раньше ожидаемого - Runet.news",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB1Rmo4dXlzZW1KUXFJSGZHNkg3cllMM1VQWU11MGdWZkVVbjA2ODhUc3BoV3F0Q05mX1ZPYU9HMjhrME0?oc=5"
       }
     ]
   }
