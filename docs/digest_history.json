@@ -1,15 +1,5 @@
 [
   {
-    "run_at": "2026-11-08T15:03:19.136188+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-08T19:36:16.687461+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-08T23:39:28.328643+00:00",
     "sent": false,
     "items": []
@@ -1276,5 +1266,10 @@
         "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB1Rmo4dXlzZW1KUXFJSGZHNkg3cllMM1VQWU11MGdWZkVVbjA2ODhUc3BoV3F0Q05mX1ZPYU9HMjhrME0?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-08T20:18:15.202694+00:00",
+    "sent": false,
+    "items": []
   }
 ]
