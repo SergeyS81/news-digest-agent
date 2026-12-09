@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-08T23:39:28.328643+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-09T06:08:06.394325+00:00",
     "sent": true,
     "items": [
@@ -1271,5 +1266,26 @@
     "run_at": "2026-12-08T20:18:15.202694+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-09T05:35:57.685051+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "«Приходят те, у кого нет выбора»: как «Раифская трапеза» кормит нуждающихся - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa00tNGRtd1NTSm53X2tjNkl0TGpVYlVYV2JqRElMc0tPME1hRWUzeExzUVFXQ0l0c25xNGZjTmU4OWhzZ09DZWdYT3lYVVo0eTFIbUJfTTJ5ZDFfNXgwVVNHZDRJRDhRYkMtd0JlY3JObnNVOHFZb09tTk1ZYzJqS3ZDRTFBaVpfUjZnNHRQbXlWVUhJSlZpWm5XUnNjbngwMy1XZWNKSEUwTnlQZnZETVYzc0E5azg?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Microsoft призвала правительство США ввести государственное регулирование ИИ в 2027 году - Rozetked.me",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONXZMOWtpT05CLXFfMnhDS0pIUTE0SW9LeG94eEowLTNmUWNMUUZ1NDVTY3Y3RTNMYlVtc2ozYjdmNEQzZkJBWHh3eFNTRHhBaUo2VjNzNWZvYnNBMVZ0UWUyUTkybGtIQTVFaGhvOXpaZEp2a1cxUFBtZF95Y0pkRkl6eFNsSWVrMzZRUEx0QWk5ckNnX3h6RGdZLWhSZVZNSWpjb09aT19namozM2hiN2UwOU1pZWUzdnVZWg?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Black Forest Labs впервые выпустила ИИ Flung — в чем уникальность этой языковой модели - iXBT.com",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXNOOTlwMGxmN19yVm8wMEZZd3FDYVYxbFJzZ0t6ZDdfSTViLWZuUXljU2twNjVkMm9UU3NZNDJNWHdVR0szN1d2V3U2N2JsNmlvcFgzd0dqSklCeVdRLXE5V0x6WTl6bWVqYW5xdnFobGpMN28zc1BKb0t0YjFWNlZveW1jX2lQRjg2RWwxZ0UzUGotUWx6eFNzMTlvMkJFX012TDVNbnhtUHpoMVZHd1p0aWR1Mjh1aV8zVDJRNNIBvwFBVV95cUxPdXNOOTlwMGxmN19yVm8wMEZZd3FDYVYxbFJzZ0t6ZDdfSTViLWZuUXljU2twNjVkMm9UU3NZNDJNWHdVR0szN1d2V3U2N2JsNmlvcFgzd0dqSklCeVdRLXE5V0x6WTl6bWVqYW5xdnFobGpMN28zc1BKb0t0YjFWNlZveW1jX2lQRjg2RWwxZ0UzUGotUWx6eFNzMTlvMkJFX012TDVNbnhtUHpoMVZHd1p0aWR1Mjh1aV8zVDJRNA?oc=5"
+      }
+    ]
   }
 ]
