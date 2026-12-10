@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-10T01:27:17.955219+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-10T09:39:34.584143+00:00",
     "sent": true,
     "items": [
@@ -1259,6 +1254,22 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Верховный комиссар ООН по правам человека призвал усилить регулирование ИИ - UN News",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CelN5cWkxX21VRlhjUlM3amVGUzdXdHNQRDFSYzlDcGkzMm1XZHU2X2hlOFM5TU9ocUh4djU5T2Y1Z05VbE1OY2gyenMydDZyeHNEWVlzMA?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-10T09:26:37.733819+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Edifier выпустила беспроводные наушники с дальностью подключения до 100 метров - Компьютерра",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZElXZENLTUlVOVRieHRaUWtITEF1Q1ViTzNQc0V1MEpTV3JLOVhCQWloc3ZiVEhBS1N1LXAzajExRUFXXzJMLXVDb1pheklheWg5d1dkOWZUdDlacV8yZTFnVUlSU1pTaExUc1o0aDE1ZlJsM1lTWjMwOWY4YVZYdWRZZHdEMG9wMGVXb0ttYnZXVkUxYzFyWGpLX1ZjOU5xaVRudkR2Y0MxbjN6NDhjQ1RVVW44dw?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "На арене Финала Гран-при ISU ввели запрет на российский флаг - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTloaGVwT2Rnc1ltWWR2TWJWd0dWaVhEYkt3TngxX3FkVXVvU3dVaEp1MlhMckM5SnFfOWxwbFV6WmRxbkFjb3FiRTBHZmJNYy1vUzJrOGNHZVAxTmlaMEdXMmtESzY4WG5QTGktQU85ejVPanB4QkIyQjZNODRqQmdBQ01fVTd5YkpXZlVQWnJ1VXNEM3N4N2tlVVRwTllSR0Zv?oc=5"
       }
     ]
   }
