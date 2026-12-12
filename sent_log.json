@@ -1,20 +1,5 @@
 [
   {
-    "id": "3e176844c8304f97",
-    "title": "«Приходят те, у кого нет выбора»: как «Раифская трапеза» кормит нуждающихся - Татар-информ",
-    "sent_at": "2026-12-09T05:35:57.685051+00:00"
-  },
-  {
-    "id": "b1d7a0f817d245bc",
-    "title": "Microsoft призвала правительство США ввести государственное регулирование ИИ в 2027 году - Rozetked.me",
-    "sent_at": "2026-12-09T05:35:57.685051+00:00"
-  },
-  {
-    "id": "a8388ab56db17309",
-    "title": "Black Forest Labs впервые выпустила ИИ Flung — в чем уникальность этой языковой модели - iXBT.com",
-    "sent_at": "2026-12-09T05:35:57.685051+00:00"
-  },
-  {
     "id": "3097d34bc571a5b6",
     "title": "Верховный комиссар ООН по правам человека призвал усилить регулирование ИИ - UN News",
     "sent_at": "2026-12-09T20:39:47.062755+00:00"
@@ -53,5 +38,20 @@
     "id": "ce9dbbb7d2f343f2",
     "title": "OpenAI releases GPT-6.3 Astra, targeting usability complaints without raising API prices - Superpower Daily",
     "sent_at": "2026-12-11T20:43:51.919201+00:00"
+  },
+  {
+    "id": "c64917aef7041fc8",
+    "title": "Двоих жителей Лениногорска госпитализировали с симптомами отравления газом - Татар-информ",
+    "sent_at": "2026-12-12T10:59:01.381592+00:00"
+  },
+  {
+    "id": "efb7e8a430b9d007",
+    "title": "OpenAI launches GPT-6.3 Astra, AI model that can work autonomously for over a day - Firstpost",
+    "sent_at": "2026-12-12T10:59:01.381592+00:00"
+  },
+  {
+    "id": "eead268d36af0925",
+    "title": "OpenAI and Anthropic quicken release cycles as AI research becomes more automated - Traders Union",
+    "sent_at": "2026-12-12T10:59:01.381592+00:00"
   }
 ]

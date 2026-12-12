@@ -1,43 +1,5 @@
 [
   {
-    "run_at": "2026-11-11T21:21:10.179124+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Google выпустила свою самую мощную ИИ-модель Gemini 4 Carbon - iXBT.com",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTW1YTWhVTGFGWm10SEw1Q0x3OHJ1NTFDT1ZhU1FxcG1CcjdPbjBtN0xDSkNRLUdXcmQ0MC04QjFxbEtzYlhIdTBFNEVSN1pqdXotQWdZcm1IaGxGbjROa0RpMVpWbWZiQjlTc0dnQ2xreWtYNWdsNXFhMkdNNVRkWDc5bVQwWDdFbXc3UnQ3emNJUDZwN3VxVDlpNE02TXPSAaQBQVVfeXFMT0RjUGdrYm5EN3k0R2pGNlNGdjBMN09Wc1ZlSG1vMVBBbFpDQmhGZXRGMjFfQzBVVFMwRVVnYWRIYnBGcmlnUXY4SVdlQjBnVF81QldhQVU0d1VQMFlrbFhiWGFKT2N3WmlaU0Y5RHVMc3drY0ZYQ1NldkU0cHpiVUxDemFTeE1rLWVnd3d6UGhRNjNweFpLb1lmTzFWS3kweWNXUi0?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Google DeepMind Releases AlphaGenome 2 for Cell-Type-Specific Variant Effects - MarkTechPost",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1BHV1ZHQ3AwOTRDSVlRZGY4R1lFZks2Mm9ZdWcwTTZ3NVNrT1hiR0RGMExuT0RZR0p2WGZwZmpvVUtKWTNxbC1TUTgyb1c3S0U3ald4RmZNTmNkSUhuVFZVWVFiRG1oOEc3M0ZSN2g4SzdFUUZHMkxLOG5STTVCMWtXeVFHa1RQdUlDdHY5R2VYQm9mMUFaSVhrVVbSAZwBQVVfeXFMTWtQR1dWR0NwMDk0Q0lZUWRmOEdZRWZLNjJvWXVnME02dzVTa09YYkdERjBMbk9EWUdKdlhmcGZqb1VLSlkzcWwtU1E4Mm9XN0tFN2pXeEZmTU5jZElIblRWVVlRYkRtaDhHNzNGUjdoOEs3RVFGRzJMSzhuUk01QjFrV3lRR2tUUHVJQ3R2OUdlWEJvZjFBWklYa1VW?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-12T02:52:47.714413+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение и прорывные мед. технологии",
-        "title": "Health Check: Clarity shares soar on ‘breakthrough’ FDA designation - Stockhead",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFlId01DT2J5S25xNkVmaUNfdEVhcm1zVVo0UkVGWUdURDdHQjJRMU93OHRsWlhaMVlKcjNyODhVQ0xvVUJQZ3RGXy1rM0t0bGZmUHZmaEZRdmVkNEZsM0d1ekxnX25GQkdiSHkxb0ROU0hNTkZKRTJUcjlKd3hETEc3ekd1TE80S0RqWW1JRk11bV9QQUhjY0xYa0RGZw?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-12T10:55:50.034353+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Госсовет РТ рассмотрит 19 ноября вопросы по бюджету республики и запрет вейпов - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0FSRUJrc3RYcE1DVnNSX0w0RVA3eng2UE9MN0RFbEZsME80UmoyaTZLdG9mUk5JbVNMZ3Z2d2RlMjB0M2owZ0YxWTRTNGpmc3lQTDRJQW9UQWtiOTRkR1BrWnVLYVEzVDJHcVhUeHFXMk1ETHRiWmlYeUx3QXdDbGdRTGIwcnUyRW1yWEZGUzhPakFKdmxXazM3WksweE9qaFVmU0ptcGJvVXpWRHV2eG1NUXJ3RE9pUE1WQjlqdw?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-12T18:50:20.423868+00:00",
     "sent": true,
     "items": [
@@ -1152,6 +1114,27 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "OpenAI releases GPT-6.3 Astra, targeting usability complaints without raising API prices - Superpower Daily",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlFlamhGXzdqYWtEQ2ROb082SFZFcEJMeGpVSlZMMm0wdjhoRUNuXzFNTmMtaW5YdWdGMkl6T2hNZTZzZU1lblBVZU50bUYtR0JIS0wwT3ljUlZwc1hONkdTcWlJaFVtZWdZandIbVVsN1liclNKQ0JHdWVIVmwtUzZfUDRFMnJlTWEyUENhRzNiSkxYU0RpSVZ6akNMcVd0dzBBUEh6UkEwRzF6QVJJbThMWV94Sy03OFFyQWJB?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-12T10:59:01.381592+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Двоих жителей Лениногорска госпитализировали с симптомами отравления газом - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUp1dWtoUkxqMG5sTm1nRWp1ZTNtWXdncmY2X0l3ZzFfaFJNMUtMMmZxWTdqMDJJWXIxRk56NVBsUVctUG4wS01PbEludzFieTlNbmJ2c0s5cnVGRlNTczY3dWVKVmZkWVhjSU80OHZwYmVTdXQtZFR3bHlCU0sxQW5Xd1RJSXJsSGFNVlpDX3pxUXZMd181UDFKaXR0MUlfUUZvNnczQzI1WkJON1UyclREYThfQlU?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "OpenAI launches GPT-6.3 Astra, AI model that can work autonomously for over a day - Firstpost",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmxPVkFrNFRRTjJLdS1SNmlRREp3eUVzWFA3Nk9wTDBpRmRCUlZYdlFBSzNUU19fQnVzUUFlMEdScVk2aHNPclRZRFdoVWVFbDBzbzlJZWJqMTVCZ3RmNDN0Z0lvQ1dvVS1uXzJTVndOVXZiaVRKWlJNNTJna1FQWFVMLVh3Yjl4S2YtZEw5U2JJblNHT3o0Qi1yNU5qZzRXY2c2eWJhaEtKM2FzQnNJNkNMYXVkOWtuVzdIX3dYMWFxSkHSAcgBQVVfeXFMT2JCTmVNUTBhRXVfVkdURkVIMnpYNHJoVm9zY3BJTE5TWnAzcWo2Z1BZdFBzOW5QOEJMOG5kRzd4eU1FTFVJQkZDT2puZ0QzeTd5eGdOSEg1bW1JakJaMVNBTzRaYmV3ZkZOckN5TGdfR3RBOWFvV0NMbWkySU5BRnNxUXBacU9fLVZMTGViS3p4ZnNYc3gyU3V1VGpoR2pOV2lwV08tdml6X0hFVjRBTEhndU1XRWFZaDdyN2VnMV9wUHkwai1HVmI?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "OpenAI and Anthropic quicken release cycles as AI research becomes more automated - Traders Union",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTBKbjRwaURtcHhWeTZrVVBqZUVjazJ3R0oyQ0wxNjZqblNaLW15a214eERBN2NfY0V4N0J5dXVnLTJUVFpVOTZiOFl2a0Y1b0pMMjlVMjVqWks2MUUzbGU0SXdCbENoMkxiYTlyYl90YldHUEFhcVlweGZHTllraTNhbENxeFRjSXIwMlJUVHNBZw?oc=5"
       }
     ]
   }
