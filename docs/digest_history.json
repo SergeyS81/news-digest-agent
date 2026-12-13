@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-11-12T18:50:20.423868+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Российские средства ПВО днем сбили 76 украинских беспилотников - Газета «Республика Татарстан",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3BlWjJSejRPb05GU21BZDduZHdwT1hLQ1FlNHUxaVV5ZHJwd1pOSHRHbVplNzRNcXprczlQXzlDWE9OSjhRMUh5Zk5Ta1FMR2NQT1lFbTlsMG83aUNhTnZaSVNmWlByRXEwOHdwSEFpeDJITUVBSGQwOFBrNHdaUEJGaV9pU3BMT21wSTZZWmNxX2N5NkVDeXJhZw?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Правовые и этические барьеры ИИ: на Каспийском форуме обсудили регулирование и межстрановые соглашения - Голос Степи",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PSmh6QWpRSHV4U0RHUFMxZXFTN3dYcmctaWpyME9udXFxSzcxT1kyTTYzc1BWTW5RSHdWamR2b1FjM0o2Z21XTkN1bWczQ1Yxb0YzT01DQQ?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-13T00:11:20.530564+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-13T07:50:07.647271+00:00",
     "sent": true,
     "items": [
@@ -1137,5 +1116,10 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTBKbjRwaURtcHhWeTZrVVBqZUVjazJ3R0oyQ0wxNjZqblNaLW15a214eERBN2NfY0V4N0J5dXVnLTJUVFpVOTZiOFl2a0Y1b0pMMjlVMjVqWks2MUUzbGU0SXdCbENoMkxiYTlyYl90YldHUEFhcVlweGZHTllraTNhbENxeFRjSXIwMlJUVHNBZw?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-13T02:46:50.677675+00:00",
+    "sent": false,
+    "items": []
   }
 ]
