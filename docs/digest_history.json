@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-13T22:31:51.341013+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Новости СВО 14 ноября: ВС РФ освободили Котовку и давят ВСУ у Доброполья и Красного Лимана, Сумщина без электричества, новые переговоры в ОАЭ - Life.ru",
-        "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9zZDdsS0xDTXFqX0N0bkxhZVNLaUZHTVd2V2RsdlJ3Mm5lOWtpX09YcExRa3RlcVN2bTNWMTVR?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-14T03:05:48.733916+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-14T10:14:55.926281+00:00",
     "sent": true,
     "items": [
@@ -1108,6 +1092,22 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Epic Games выпустила Unreal Engine 5.9 с ИИ-инструментами и генерацией 3D-моделей - iXBT.com",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDE3YUttZHRyWkJXeTFzNFhSZVh3Uk5LNENUZ1ZnbHhWOU5LOGNDU3g5MFdwaFJtdm5MczRocGprR0JuZDRDMmUyc1JLUGhhazdJN2oxaTVGOGItTTJBbWV0S1RNZmlNa2JnLUUwaFhHWTBsb0VVdXlUbWpDSTY3X2tFa0lEbFZVMm9PamtNY3JzMThsT044R215aWQ0SGZrUjRBTTdRR0c5eXlvSy1VVlAzOHNDcmVxTUpVbmVVd9IBxAFBVV95cUxNbFdqY2RCRVlUaWozZUU5UVVMMWxyTGQxN01xb0Z4Wk9vZTVLSnJwMm4zLVhpLWR4dXdYUlMzSXZIWXJyTGRZZndvS1ZzNUl4cjc0Vl9jNEs0OUxPdldGblgwMkJ3MG0tZGxhSkk0SHlWR2JPRXdTbjVQNC1BeXQ0VW9TRmJuM2JwYmVSbnlUOGlIZEtqWk5oRDNXdVlzYWhGSFRjbS1CbDRTYXRka1B1aVdBbzZ0WXNUWjF4cmFBTXdNMEFM?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-14T07:44:03.516777+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "В горбольнице №7 Казани теперь можно привиться от аллергии на пыльцу березы - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXBfa1ZWUFJlNGVXUk9zYm80aTF4eFpqZjd1Q2FGVWFQSHkyUGU0M3FzT0Y4UzRDZTlCUkJ2TGVkOEpVVFBiRE9zU2QyMVJUS29Ja1J1SzRfUFJJRmdZeUdLeUtFaC1FR0VyM0hERDRFMEU5SjhRLVlpb1BuaTVnNnZ0Rk9wQXp3RmhQc1QyQUNLejJiMzJVVGpLZ0lZbnBCUDRVTmRYcUtfcW00a2NKYldR?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Рекламу в «Телеграм» и YouTube запретят с 1 января - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sTVl1eVpKQlRxQms3NkhiMEhMUlVRT2FDWmF1dm9IQmVMTU03dUhrVVB2bk42WWlNa3AxY2p5VWFlbVJqN3Z6T1lXQnBXU29pVDUtOdIBU0FVX3lxTFA5aklteUd6Q0JLY3BVdGV6QzB6YjFIeUszNHVhdjh5SlB6UFlJcUF2U0ZZU0tsZDJRSW9lZ1hINjFfcjlob2o3cFJ4LWtkVjF4eDE0?oc=5"
       }
     ]
   }
