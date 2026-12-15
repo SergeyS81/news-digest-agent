@@ -1,47 +1,5 @@
 [
   {
-    "run_at": "2026-11-14T10:14:55.926281+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение и прорывные мед. технологии",
-        "title": "This cancer drug is a breakthrough. FDA must fast-track it | Opinion - USA Today",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUw3MXVCNF9YVG5NUXJXTUFtR3RqWUpqUURhdjZCTWJWa1RLQ2JvTC1TemZjOXV6Y1NTMmNIaU5Qa0ZwWUVkTHlaMGpYSVpCYzNBZmJRdzU4bHBvY056NU5Rb2tMUXVjaWR5ZGRIbkdYREd2N0xLS1JYN25iQ0EzNmdpby1kek9JN3d5RXYtSlU1X2ZQZkkxOENpYTVrMVM0M080TVpZOEVXX3pZUWRXRkNDZw?oc=5"
-      },
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Мир уже близко? Чем закончились переговоры по Украине и когда может завершиться СВО: главное на 14 ноября - Интересная Россия",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRHJfLWpWcnVwZ0VfZkU1QnZrb1E3YnktbzRtSl94WllVRGdtM0liWm53SHNuTG5SVGtYak9RcDQybVV0QTVINjNwQ2hjRkJUYjNIakV6cHFUVDhfNFE0VjFvMWpqLW5MRWRQamZJQVg1dTVhcVo1OS0wMExDekh3b1pBZTlON2VsVGtlZm5hcUxnRXBrUTI3dUNVNEt1Z1VXWU9yWE5HSGlHekQzYXI0akxId3p0SmRvb29KczBjRmkzbmI3S2JJdnoyU09KbVBmNEpsUU1LakNUUQ?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-14T16:59:30.479123+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Когда закончится СВО на Украине: последние новости 14 ноября 2026 года, переговоры Путина и Трампа, прогноз на 2027 год - Интересная Россия",
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVUVuRW5zNHNUVFlhYlpodHVSdmZUXzg4dW1jUXN2Y29SRGczeDFsWlJJVGs5UEFfdzdlYnFqNmVCSnNCWmc5aW42Rjl0ZnVKaXVCOEhoZmlYUGJCV2lYTkNSS1haRWpHSDdKM3lNVDl4aV8zUDczRThvdzNzX3ZOTE9JVDJrM1NfVlNPeEI4UTlfZGJIZWFGX245Y28zTnlfSXpaMEJZOXhLVkh0aWNqWVdiWl96dUdsZWhkUXdiVDhCTzJ2dnZuZzlCTkx5V3ktVGpidXYxQmxISHJjaDdDaDVfWC1qM2RnZ1NUeDNoaWloMVpMTlZOQ0dBckJpdFpyc2JTRFZLd2NCVlk4d1Q5WA?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "DeepSeek добавила функции приложения в API и выпустила chat-demo - Pasquale Pillitteri",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlBOTHlDSUNqX2FReWl6WDRFQlFtMnNHdVZtem9nYTZqeU85TlNHTmxBcU5oMG1CZXBWQ1B0SEswbWdJQWlYOEh5Q2RBQjlZNThDMlk4Sk9fNnZ3UEN3TkNSWlVyb21Oem1MbndFNHYxd3RKWUtFbnVkZk1qWUxvbXl4dDFpWDVZaVpv?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-14T21:23:27.130698+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-15T01:48:35.092204+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-15T09:13:13.132039+00:00",
     "sent": true,
     "items": [
@@ -1110,5 +1068,10 @@
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sTVl1eVpKQlRxQms3NkhiMEhMUlVRT2FDWmF1dm9IQmVMTU03dUhrVVB2bk42WWlNa3AxY2p5VWFlbVJqN3Z6T1lXQnBXU29pVDUtOdIBU0FVX3lxTFA5aklteUd6Q0JLY3BVdGV6QzB6YjFIeUszNHVhdjh5SlB6UFlJcUF2U0ZZU0tsZDJRSW9lZ1hINjFfcjlob2o3cFJ4LWtkVjF4eDE0?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-15T04:57:34.584373+00:00",
+    "sent": false,
+    "items": []
   }
 ]
