@@ -1,45 +1,5 @@
 [
   {
-    "id": "22df77802c741490",
-    "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
-    "sent_at": "2026-12-11T20:43:51.919201+00:00"
-  },
-  {
-    "id": "580c4acfc0dbd558",
-    "title": "OpenAI Releases GPT-6.3 Astra: What Changes - CASRAI",
-    "sent_at": "2026-12-11T20:43:51.919201+00:00"
-  },
-  {
-    "id": "de049289b534af82",
-    "title": "OpenAI releases GPT-6.3 Astra to fix the usability complaints about GPT-6.2 - Startup Fortune",
-    "sent_at": "2026-12-11T20:43:51.919201+00:00"
-  },
-  {
-    "id": "9318c8ef9c9c4fb6",
-    "title": "OpenAI Releases GPT-6.3 Astra With New Persistent Mode and Better Coding - The Mac Observer",
-    "sent_at": "2026-12-11T20:43:51.919201+00:00"
-  },
-  {
-    "id": "ce9dbbb7d2f343f2",
-    "title": "OpenAI releases GPT-6.3 Astra, targeting usability complaints without raising API prices - Superpower Daily",
-    "sent_at": "2026-12-11T20:43:51.919201+00:00"
-  },
-  {
-    "id": "c64917aef7041fc8",
-    "title": "Двоих жителей Лениногорска госпитализировали с симптомами отравления газом - Татар-информ",
-    "sent_at": "2026-12-12T10:59:01.381592+00:00"
-  },
-  {
-    "id": "efb7e8a430b9d007",
-    "title": "OpenAI launches GPT-6.3 Astra, AI model that can work autonomously for over a day - Firstpost",
-    "sent_at": "2026-12-12T10:59:01.381592+00:00"
-  },
-  {
-    "id": "eead268d36af0925",
-    "title": "OpenAI and Anthropic quicken release cycles as AI research becomes more automated - Traders Union",
-    "sent_at": "2026-12-12T10:59:01.381592+00:00"
-  },
-  {
     "id": "0b1cda8d59d973af",
     "title": "УНИКС обыграл «Автодор» в матче Единой лиги - Татар-информ",
     "sent_at": "2026-12-13T17:26:54.316810+00:00"
@@ -68,5 +28,30 @@
     "id": "42ca24b2205ecd89",
     "title": "Рекламу в «Телеграм» и YouTube запретят с 1 января - БИЗНЕС Online — Новости Казани",
     "sent_at": "2026-12-14T07:44:03.516777+00:00"
+  },
+  {
+    "id": "1fe51eeee21f4727",
+    "title": "Глава Бугульминского района провел прямой эфир с жителями - Татар-информ",
+    "sent_at": "2026-12-16T12:17:52.025241+00:00"
+  },
+  {
+    "id": "dd96a36798423b0b",
+    "title": "«Рубин» выкупил узбекистанского участника ЧМ-2026 Урозова - БИЗНЕС Online — Новости Казани",
+    "sent_at": "2026-12-16T12:17:52.025241+00:00"
+  },
+  {
+    "id": "8949ecba981c6ae4",
+    "title": "Meta* выпустила ИИ-агента Muse для Windows — он может управлять компьютером в фоновом режиме - RB.RU",
+    "sent_at": "2026-12-16T12:17:52.025241+00:00"
+  },
+  {
+    "id": "f7e2b465953a6ed9",
+    "title": "Хакерский арсенал переживает революцию. Уже 50% популярных новых инструментов для взлома на GitHub связана с ИИ - SecurityLab.ru",
+    "sent_at": "2026-12-16T12:17:52.025241+00:00"
+  },
+  {
+    "id": "10203bebc6a209f9",
+    "title": "Хамитов: Постоянное регулирование необходимо для развития беспилотных технологий - Татар-информ",
+    "sent_at": "2026-12-16T12:17:52.025241+00:00"
   }
 ]

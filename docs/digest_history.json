@@ -1,32 +1,5 @@
 [
   {
-    "run_at": "2026-11-16T01:55:03.030122+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Новости СВО: новейшее супероружие вызвало хаос, «Кремль повлиял на переговоры и раскалывает Запад» и грандиозный раздрай в Европе из-за Киева - Блокнот Россия",
-        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMThKdHhMT0xxYjhZcGlIWDJnOXg4eWUyZ3FUUmY2aWRldnA2Q19iVmhqeUZGSEFSdUFXdnlYRmdnNzViU1VLN1RYb2ROUXdKempaWnFvZnZiYzFXUHlPMG5IVGkwc2pJdGxYQV9DSTNLZ04zdS0zX0JTWDNXeWt0Ul9tT0RUWUVGbHlvci1NYWhNcGtoSzRPS1JaUm1mOG5OVHlrQ1FSM0ExZ2tqU0FJU3ppTTRTRTk2bVo4V0lZTkk5NzlZTzVBN3hxc0JRRFR4WkM0UC1Vd1dZY1FnNmhsbUxyXzgwWnd5Z1NlUFlsSkNUUTdhMHlkX0pvWGVtX3pGN2xNNW1SVjBxQQ?oc=5"
-      }
-    ]
-  },
-  {
-    "run_at": "2026-11-16T09:29:51.572266+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Абдулганиев ознакомился с работой социальных учреждений Новошешминского района - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakg2c1pmTWZRcGFWQ1prUzF2UUtIY1BCMlE2Y3ZpVUZ3enlwMVNOZFFSemxaZm1FTk1mUE1OaGdUSEpkSXFJeUZEUGZDaEpkSFAwaG1KOHQ5UkJyekhkOERtdjN0M05aYWN6aWtOMkhzdTl0REVBUWV2dk50b001elFWaWpvQmVEcXhlYjA1TWxDMlpfRjhXc051aEFkdld5U0pPTjlER0dsb3FjR0o0Vm1FOE1ZNU1MZndz?oc=5"
-      },
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Румыния инициирует переговоры с Баку, Анкарой и Ереваном по безопасности Черноморского региона - Report.az",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHEzVlRtdWdYRUtLTGxxQXU3bWRfdnZ3YlBlaVBFaWJyTlZYN3NaS3JFTjdZVFFMUWpsa0s1elJNTU1nelhHNmdKLWFJcEkyTzRhaHlGTWlndDVzbFQ1UEZyVzBtaWx2OGxjTmtYRkM4VkJONGxpUnpFemg2QWtxQ01hZ0tFNFh6V1RTUDU0S25sR1dfS2RyaThzTE5iNXZwYnFENy1Lak5HNnVuS1pSdThHZXBPS0JQQzBEeDZpbnBWM25BMmZieE9hZDh5TXZDRFE?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-16T20:20:47.714594+00:00",
     "sent": true,
     "items": [
@@ -1026,5 +999,36 @@
     "run_at": "2026-12-16T01:02:50.925345+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-16T12:17:52.025241+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Глава Бугульминского района провел прямой эфир с жителями - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOck95Y3JCbUFBS2FkMjlnd003d0h2cXhHM2V6TkF1UzM3ZzVsdldlMGNTVnpaeXJVRF9xbzhHb0xUYUhrTndKVVVKRXNYZmhNR2Fxc2lTRm5ZSC1VSnh3QlhtVzVDeWhYOUJyVDdhU0puem04SEtCcFRraURFTjZlOFJLZTJPbEU5X01Nenc1ZjJJdUl0UTg1SEtaU2lPeFZk?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "«Рубин» выкупил узбекистанского участника ЧМ-2026 Урозова - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqVnRzZ1dCS3l4ZGRiVDZVendpYXZsSm10UGlHa0dDYVFqcmd3Zzd2QTAyZWREa09LWU15ZzdwSU1sUXpzbVdLdXlwVEtkNl9fM2g0ZtIBU0FVX3lxTE9sSkdxYmFCNGlETFkzdktGakJJak83TGxhZTdaZWpMSHI5Uk1jMXk2bWZsVUtPSGFrU3lXRUc1c0FMZVFaazNySnhhUHBrM3ZaWkg4?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Meta* выпустила ИИ-агента Muse для Windows — он может управлять компьютером в фоновом режиме - RB.RU",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXM5R2o2MVV1U2NnZm5DazN1VmcxcjFCWm9TcGJ2cGZ5VVpYM1NRQ0V1UmxPSEdiR2VDeUI3aUZqdzUzYjdpMjUxazBmbGI3a2JKQ0pYQjZxaEpyMHpOTHVnMFZKMW1hQkE0cU1HMnRkaGhFcVNHNGVrWmNOdzkxemVoTGg3UHpqS0s5WU1sdkZPbjZHUGF0Q1hsdVNlVG5hbXYxYXFOMElGbFpwQ0E?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Хакерский арсенал переживает революцию. Уже 50% популярных новых инструментов для взлома на GitHub связана с ИИ - SecurityLab.ru",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEU3Faa2dnbVZWSXBockNlZ08zVDFCdVQ0V0x4Z2FLdGxpX1lJOEVlZnlsM3RaQ2pJTnY1TnpjZGdITWNCcEhESUZaUmZTazg4ajQzYQ?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Хамитов: Постоянное регулирование необходимо для развития беспилотных технологий - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkltRDdJU21mX0hqVUxEQllaOXBHSWRsWTBrblVUT3ptQmNQSkZsYWRVQWdtQ1Z4MTctRVg3SHRXNEs4enhNbDJ6VDQ0RkRnQWdmNVlvMUxlbWxGNVZlVml4Tjd6X3UzeHpZV2dEZWIta19Kc0FXRVVzSUl1blp6dHEyU1g0YS1NdGFTTUgyQldnVW9POVRqTVhzbTMtWTJWRnY5bGkzRXlFZHRfLXlVbks0d09Qam5Db2pHZ0ppaWE?oc=5"
+      }
+    ]
   }
 ]
