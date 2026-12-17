@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-17T13:10:35.176709+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение и прорывные мед. технологии",
-        "title": "FDA Approves Breakthrough Treatment That Helps Children With Type 1 Diabetes Keep Producing Insulin - SciTechDaily",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzZkaEVNM0padGdaMGhBcVkyN05vWXg4WkRhZnkwOGFDNWJsc1lqaTMzblRUR1BRd0lwWjVGcDh2ZHJmbEpoVjJnM3N2ZXFPSGVRcHdWdDhSaFdlV212Sy1CX1FnbVZBODBjMzVScUZvelJnSFJBNHlMVnJtR1VueTdtWDVLWVFBNnc0SjdYNTV2SUVxbDdDVGJWM0lUdTc2d1dsY1dBZVQ1dE9yQVhYcldnZmV0SkVRa2VGNzEyc3loOWM?oc=5"
-      },
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Татарстан на четверть сократит объемы мусора: «чудо» обеспечат росчерком пера - БИЗНЕС Online — Новости Казани",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oWFlYbHBQVzliLTlhQkdyUDlrVDFjaUFST3N3a3loWWN6d1JDd0czX3E1bTZZZlRKazZvOFhtUXkxQnZBRk5WRFNwaWY5RFZLbDgyeC1IRmvSAVNBVV95cUxQbTUyQlNuTDM5YVRUcl85aGVZcUlhcUc3TFhHWnl3eV9vMm9jVnRUdHdxOTZWaW1SV1lxczdpSXJoVmVVR1NJMlA0cnpwTVlrQnZzSQ?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-17T22:13:20.279590+00:00",
     "sent": true,
     "items": [
@@ -1074,6 +1058,27 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "АС РТ запретил британскому банку судиться с татарстанским «Аверсом» из-за обмена облигациями на 85 миллионов евро - БИЗНЕС Online — Новости Казани",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rREFkWlUycExOekY2d29CY0poZWJjS290YkNtMXE5clBNTlNVSXRtcFNFeGNTc2swcHkweHBHY09zS1A2M3pJVXNiUTg2VlJudWE4VNIBU0FVX3lxTE5sSVdYNXJNT1Y2cHpwOEJTc3VBTHNWSTJyMEk5dDkzRGlwY1N0RVlVVXJXLXBzYVA0Z2k4Yks2c25USmVYcmpsNDFRcVVOSmVzS2Fn?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-17T16:28:15.244847+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "В казанской клинике РЖД начали обучать сестер милосердия - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2dndV9LRUdvYm5iMDR3NWdjcHVQa08ybGEycUhTT0FzOU1PMTdFbGxsMU9sdVFJRXBKSVNuVEhpZVZ6cXh4Ujl0UVJOSnVGVGFPVFBBWkpsQkxpc2ExR0M2WTJzZTE4MXc5MkxGUjk5eldZSm1zN2Y1S0FfbnVtWUJoT0k5R3hrMm8wdWc2aF9Wc0xVWU5ZX2JXM2RGeXpyQ3dRYXFDZENydVFLazhN?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "New details on OpenAI hardware product include release timing, software, more - 9to5Mac",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGoycFo3VnlqNFdTT2NGUTF1Q1ViYTJXaE5GRHdQMDgyWGFoRTFBRU9EYUx0ak14SXNaVFRrdUdOZnF3VmtIRmZYRTRXX3AtYWR5YU9GbXFIYWdfVVQzQW1FeHFxc1E4V29JUG5EWms5MkNQeWRPYnVxbzBjS0lfZnIzbXJHaWdveWJ6R0NENjVMWFNTUTMzZFpXZ0doWGVLZHc0VnVtNlFzX2M?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Cramer Backs Anthropic Long Term but Waits for Pullback as 1 Billion More Shares Near Lockup Release - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRRkNIYlE1VWtUdDVzY2dRVm1va1FIYTVTUXowLWtRVkZsN0IzUWFBalFveHkzaTNDb0NaN1pnV29pZlRFay1fWnRaMGpEbUJkdlQ3LTBvQWt2T2dhRl9IbWFQaThJVFBwcXZtRWpzTWh6X1lCeUE?oc=5"
       }
     ]
   }
