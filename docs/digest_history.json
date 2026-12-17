@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-17T03:43:56.916962+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-17T13:10:35.176709+00:00",
     "sent": true,
     "items": [
@@ -1045,5 +1040,41 @@
     "run_at": "2026-12-17T02:16:40.338873+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-17T09:38:25.242976+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Хирурги РКБ Татарстана в Казани спасли двух пациенток, разделив одну печень - Newsroom24",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMHR4NmVMdGFTMGw3OWZCZTU4N1ZQOGVOcDM4dTVKaXNfUV9WZlMtXzhoSGo4aVVMWmdqNXp3QVNPZ09oN1BjU2o1MzhTY0V0MzlQcG5GaUJubDdFUWY3MEJrMzA5ZmJEYnc?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Врачи из Татарстана спасли две жизни с помощью одной донорской печени - Телеканал Татарстан 24",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWIwUXZjRHp6a25KR3JQZVg1VzRKa1EyTTVfSzhEa2lyUm9WNU5FTVZKQjc2SmVmeGhUOXRtdHFRQ0EwaER6QmV1aGlLSXgzbExFWnRyd1dUWEV4bkRxVV8tSHVSSTQ1TExMSU5Td0tpMl9kd1BVUkhHUi0yNmtENTNuV0g5eFZRZjhPWXM3V0s0VU1NN3Q1YUVKS2lLSUFaSWl6Z2dMU0cxWm5u?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Хирурги РКБ спасли жительниц Казани и Новосибирска, пересадив им части одной печени - Газета «Республика Татарстан",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTDVxZko5WGhiZUxGZ1haOXYybmg4N0NiSzVOTTAtWVktVDBabzhiSlEyQnBlN25UMFBEUUdnV2c0ODAyR3JtR2Q1MWV0d0hQMmJUaEpGeFNzWDRacUhTRVptaFkzUUpoSXFpcVg3Y28yeHpIU281VEJjMUxVRzhvWFF6OUFacm9LdHB5b0VkQ1NoM2RiVlRISDYxVENiYWlOM01ZQUFfME5vYVBEMjlSSDFGaU4?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Gemini Titanium взломала за 15 минут то, что другие модели не смогли за 370 часов - hightech.plus",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUXAtN0l0OXJfMW5GVXppRXFGdWRxVVNVdWlNLWlYdjFuSnl0ajFtb0Z1a0hYS3lzQXpzakxHcFdzV0hPVmh3bi1NVFluWGpmOW1EOVhHdnVzOWp4QjJvcmhfUnVTT0xnQXRUYXhzQTV6dC1BOUlRbUZud1M2WlppZThrREZRZ0xjRVd2cDJPM2xuMDhqWlB6OEp6VEhxdF9QV1hRampVZTBsWmdON2dlT1k4MDdzZw?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection - infoq.com",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2V3htdmZBTmZaSDNZN3lpRlBNU1MxeF9ydFdGcENHM1pZYWpLbEJocEdEdWdmQWJRRGoxczd2OFk0SVJUbGNPOXI1YVNsLWFRY1RVMEYzeUF0YXdEZHc2QkVXVjh4cm8?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "АС РТ запретил британскому банку судиться с татарстанским «Аверсом» из-за обмена облигациями на 85 миллионов евро - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rREFkWlUycExOekY2d29CY0poZWJjS290YkNtMXE5clBNTlNVSXRtcFNFeGNTc2swcHkweHBHY09zS1A2M3pJVXNiUTg2VlJudWE4VNIBU0FVX3lxTE5sSVdYNXJNT1Y2cHpwOEJTc3VBTHNWSTJyMEk5dDkzRGlwY1N0RVlVVXJXLXBzYVA0Z2k4Yks2c25USmVYcmpsNDFRcVVOSmVzS2Fn?oc=5"
+      }
+    ]
   }
 ]
