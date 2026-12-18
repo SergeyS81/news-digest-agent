@@ -1086,5 +1086,16 @@
     "run_at": "2026-12-18T14:56:34.890757+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-18T19:41:32.825059+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Зеленский предложил Трампу продлить перемирие после 8 января - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96T2dsYmhMZjNHNjB0RGdETFdqVUlKeDliWDRVVGlpZlJoeDA0NWNVamtqdkNVTDVFS2YxalBYbnBacVdLejZlQVJ1cGNpQ0lSUmdEMA?oc=5"
+      }
+    ]
   }
 ]
