@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-18T04:11:40.478721+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "«Приучат платить и повысят тариф»: Высокая Гора станет первым в РТ селом с платными парковками - Газета «Республика Татарстан",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOUFmX3lwNFRMOTZjYTRPODFmNmRGNlJhM29IdmpIaFRLaU10TnNtSDVQNmk4WW5IS2JCX3FHRzlXTlJlMk9YVXp3NEFCTTlBdWNYT1YzZzJ3Q0dFQllrTjR0bUxRVGFpMndENWdNejNqN09adXg3VHhiUHdyLVptZnR1NVJYS2xwTGs5VmtWZ0dBQ3BDaWtWMGxESjhMUjFSdG1XOVdnNEk1VElIc3cxOTVrNXhicWNSckZtNWlNTEZsdGs?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-18T13:51:02.890693+00:00",
     "sent": true,
     "items": [
@@ -1100,6 +1089,17 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Cisco and OpenAI launch open source Shirudo platform for Linux runtime protection - TechGig",
         "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUmRkVzhyY0VHSUp4WGJ5Q2ltQ2hvMFFmaDZiUS1DOEZpM3VKRkZxSnZ6RVE1TE1mOWJpRU1WRmdNOXZFVm5MTmpFNVd2Vm1lOEQ2cmlhNXNzMkZlUmtMdGoxWEpSRzJvWFhvWmpJNUVURi13X3A5T003Y1ZzSy1wcm9tdi01NkxacUdpV3p6MkdxRkYxcWlhNTJCWnowem13cnh4ZjhmNnI0dWNKdnVRRnlYYmctd1BiZHVMQ3BTZWtwRHF0cnF2a3Z6U0lpaHpPYXZobC1mYkZ1QUtteDZhSkU3bXdRSDEtdHY1TF9fU2Q1ZEliV0R6RFU1dENaRWtORVp4Y3Jn0gHPAUFVX3lxTE5uWHpNd29mMGo0RFY4VTJuOGlCWXNfZEQ5Qms0bE5CY1dEcDg4QUJqWDJvbG1oajdSb2s2MzJfaVdrc3BPUzlIM081cXotQW91NE1DT1pTb3MyVzlSSng3X3ktczlKM3VQSGhBdHBXOGxyTnAwX1dEdDJCTjRUTVBUZ2xoc29wTFppVG9ySFFVRlBBSE4yeU9HLTZvM3pxTklWaWx2NkozWVJ5TDFISXRLTzhpem5uZ2dQQl9CNUlzSkdWWmw4Q1M2SzNnSTZyMA?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-18T08:03:08.829487+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Mistral выпустила ИИ-модель на 95 млрд параметров, которую можно запустить на одной видеокарте - Компьютерра",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZklkb0lLaGRyRnVnWTVPZGhnM2ZBeEUxTUZ1bVNFRkVwSzZzYWNUbENxbHZGbXl2TDYwZnk1bUV3aUhvX1FxanBCQWlRRGR4Wkk3S0lBVHQ0LTdCMUlLelpORUVaOWR6N1g0bGEzUGtlNTlkaXljb0Qzdm9iMVhRMjJ3dFd6TVlVTUtqOWgtOS1BMkt0OHc5YjczLXg2R2RkdlJjcThhWFJlV1I0SWkxUDBldVh0LU5jNGY1VHJHWWlnb1NXamc?oc=5"
       }
     ]
   }
