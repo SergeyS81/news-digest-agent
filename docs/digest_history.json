@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-11-18T13:51:02.890693+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "В Казанской больнице состоялась церемония бракосочетания ветерана СВО и казанской медсестры - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54UVotcFN4SVFCZDBKTEd3UjdudWx4R2lid2NMZnB4OEVzNGNCWjhrV29HNFgwajlhckJaSXRJM1dwLW5Wa2dkeUJ3QnBWWVVsZVhtZ2l3N2Z2UGdldk90RzYxcmFhemgwRjBGZHZaNHdlNlVjR0Q3OWl4NzY0WkE?oc=5"
-      },
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Подработка дворниками для казанцев и роботы: как город готовится к снегопадам - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaU8teE9uczRFNmYzNnk3aXk4RVkxZUx5N1l0NXpGeVFvcFdiMlRGbHRkNW9nVk02NEtDM2JvYnk2M0o1Tkl0Nm9nTTNXWEVFQ1dxQWtiR2dPa1h3YzBJTjF1b294MEYyY2ptOEx0dEp3UFJnWUtvdFVDbS1iUENKTkRtekVmMi0tZFNidmlubVRvYjRNMThna3ZSRHNJbWR5OVk0Q081MkRBTE43TlBrdU1jelBQeGFWWUhn?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "OpenAI’s newest release lands to rough reviews - The Rundown AI",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeTgwV3lfcnJGdkgwT2FfVF9OcGhPajlJb1E2a3Y5LXMzc0QycG8yU3MyNW5vZzdlX1c5bzJOMFVHOHpCS01KQWZrRW5hczlORWZYZ0Z5ZllkVGRuUV9fazZ1TWVzZ2tDN2stZ1JreGZueFJNbzVqSkRkUk90bFVPSk84X1d4dw?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-18T21:50:57.608089+00:00",
     "sent": true,
     "items": [
@@ -1102,5 +1081,10 @@
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZklkb0lLaGRyRnVnWTVPZGhnM2ZBeEUxTUZ1bVNFRkVwSzZzYWNUbENxbHZGbXl2TDYwZnk1bUV3aUhvX1FxanBCQWlRRGR4Wkk3S0lBVHQ0LTdCMUlLelpORUVaOWR6N1g0bGEzUGtlNTlkaXljb0Qzdm9iMVhRMjJ3dFd6TVlVTUtqOWgtOS1BMkt0OHc5YjczLXg2R2RkdlJjcThhWFJlV1I0SWkxUDBldVh0LU5jNGY1VHJHWWlnb1NXamc?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-18T14:56:34.890757+00:00",
+    "sent": false,
+    "items": []
   }
 ]
