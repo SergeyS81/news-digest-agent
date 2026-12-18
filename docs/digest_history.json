@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-17T22:13:20.279590+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "Новости СВО 18 ноября: ВС РФ освободили Заливное в Запорожье, уничтожен КНП бригады ВСУ под Суходолом, Европе закрыли вход на переговоры - Life.ru",
-        "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9yUHNJdW45MFNudlZvaTNOelRBR0hNajl5ZlFQWWtnRTdQLWI5QVFJcnZJRmdxZjVDRXo5QWZR?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-18T04:11:40.478721+00:00",
     "sent": true,
     "items": [
@@ -1095,6 +1084,22 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Медведев счел хорошей новостью запрет на выдачу виз в страны ЕС участникам СВО - Татар-информ",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVlfRUtZRFVUa0w1Z0JBcWd6T01lRzd5OUp0VHp4d3o3Qnp0MElRV0M3RHEzRWRPV0ZMY3dTMGk4UGlWTC1EWDJZd1RNbjR1VFRwUzVoLWJZSFRBTE1IQkhQZkM0QXR2b0l3aVlhZ1FtZWlfSnYzSnlQaGRuVGdPWGYwSEpmZl91enpyNE15b1llUDJNV0JUMkJYWDQtbUlmZXd5OUZMYkt0N0FiOEtGSmthSjh2dEdoeF8w?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-18T01:26:09.199913+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back - SiliconANGLE",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDREMi1pOUYxeXZwZHQ4cW9iZU5XYVJnMUJjWGpPWldYUEJsZ3FXbHRMeXpXT3E4SUNOWHlmVWtLWDNRZ2d1NGlxWFdpaGF1RWRrTWJmRmUwRV9ERUhQSUx3VDVDTlQ4TDV0UDJUQUJRTFh0Qnk3WmwxbmwtTWJ0ekxkd3hmU2RQUlZOd1pucEEwSE1TLWVZbEtJcU9TZXM1dF9zOGdtTQ?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Cisco and OpenAI launch open source Shirudo platform for Linux runtime protection - TechGig",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUmRkVzhyY0VHSUp4WGJ5Q2ltQ2hvMFFmaDZiUS1DOEZpM3VKRkZxSnZ6RVE1TE1mOWJpRU1WRmdNOXZFVm5MTmpFNVd2Vm1lOEQ2cmlhNXNzMkZlUmtMdGoxWEpSRzJvWFhvWmpJNUVURi13X3A5T003Y1ZzSy1wcm9tdi01NkxacUdpV3p6MkdxRkYxcWlhNTJCWnowem13cnh4ZjhmNnI0dWNKdnVRRnlYYmctd1BiZHVMQ3BTZWtwRHF0cnF2a3Z6U0lpaHpPYXZobC1mYkZ1QUtteDZhSkU3bXdRSDEtdHY1TF9fU2Q1ZEliV0R6RFU1dENaRWtORVp4Y3Jn0gHPAUFVX3lxTE5uWHpNd29mMGo0RFY4VTJuOGlCWXNfZEQ5Qms0bE5CY1dEcDg4QUJqWDJvbG1oajdSb2s2MzJfaVdrc3BPUzlIM081cXotQW91NE1DT1pTb3MyVzlSSng3X3ktczlKM3VQSGhBdHBXOGxyTnAwX1dEdDJCTjRUTVBUZ2xoc29wTFppVG9ySFFVRlBBSE4yeU9HLTZvM3pxTklWaWx2NkozWVJ5TDFISXRLTzhpem5uZ2dQQl9CNUlzSkdWWmw4Q1M2SzNnSTZyMA?oc=5"
       }
     ]
   }
