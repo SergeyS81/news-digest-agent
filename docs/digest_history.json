@@ -1077,5 +1077,16 @@
     "run_at": "2026-12-19T04:57:40.921694+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-19T10:39:55.704243+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Запрет на ИИ в офисах: каждая пятая компания выбирает осторожность - АБН24",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWVacTBiRXB6U2V1ZF9aVEZJMzdjdEU1Ym5aU2xkNjBKOFJnVnRRTUtuQXNaMnBpMFJYNUtJNmNTSVpWaUZtTU5SS2hyQ3A4UkpCSzVYWU1GTG5kTmJEbnNnN1RBR09LUndFXzNFT3NvUWhLbFJOWW9lUkpqZHI3M1kyTldjYzlBZmx4S1hlbk93MWZLSjBSTjZZYkZYcFU4X0IzRHJNdw?oc=5"
+      }
+    ]
   }
 ]
