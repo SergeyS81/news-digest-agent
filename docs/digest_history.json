@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-19T12:52:55.536623+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "В Казани продлили меру пресечения обвиняемому в организации убийства Шевыревой - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYjNvN0JKN3hUcVp6M2dwRHhtWkEtTkpnQnZpUHBKN1FhY3FmekNGYk9ObDBQbWVkRVU5UTVHS05CVDFrczMzczNYYnRUV21aMy1KMURUU2tlQTFFbk4ybUhrOVR6eEk4SjdKTGw2WWtYVXhRTXlzT2pkMkFhWmVJNFF2bXJJUU5hLVZFeW5kYXAwdzF6N3JvSGx0Z2htWFBlNWRyVW4tdGNaRGVRS01iZDlxUmRHbHhFdnRJb0xB?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-19T21:24:59.833303+00:00",
     "sent": true,
     "items": [
@@ -1086,6 +1075,17 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Запрет на ИИ в офисах: каждая пятая компания выбирает осторожность - АБН24",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWVacTBiRXB6U2V1ZF9aVEZJMzdjdEU1Ym5aU2xkNjBKOFJnVnRRTUtuQXNaMnBpMFJYNUtJNmNTSVpWaUZtTU5SS2hyQ3A4UkpCSzVYWU1GTG5kTmJEbnNnN1RBR09LUndFXzNFT3NvUWhLbFJOWW9lUkpqZHI3M1kyTldjYzlBZmx4S1hlbk93MWZLSjBSTjZZYkZYcFU4X0IzRHJNdw?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-19T15:50:33.417171+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Anthropic releases Rattle, a language for proving software meets its requirements - Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlVfdnRJRzNxYXBHTUU4eFZ5eGZKN1pRdWNfTEg1dEdrSEpEcDI0M1EwWmgwVkktbGp5OXhoeTZFb3Q5ZnV1Y2h4TTlDNl9rbG1YNUZIbW1DdW9VVHlZQ3pzRHg1ZWRqLUpDRHZCRWx6MGZQbS1QSzNkV3VpdzFlQUswQncxSndaa1dBdmFYemZ5Rjk0YUNJNmZ0MERBdWpLbWNuR3BXZFBkMGVETDVkRWFrd2Q?oc=5"
       }
     ]
   }
