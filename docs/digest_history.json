@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-20T11:24:36.642666+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Материалы за сегодня — последние новости - БИЗНЕС Online — Новости Казани",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lbjdXb1ZNaXlxQ1k1dkhNeWNLLWNINV9nZmJDVTRydDM1VEpLWGtRR0tHUE90UDRqNEFOd0I0ZkF3RE1wbXpTWHhvVk11R2hWUUpZRF9rSnpjM2cwMkE?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Ведомства Великобритании выпустили первые межотраслевые рекомендации по применению ИИ в социальной сфере - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2hLc09CLXZrTXJUd3BCTGxldmZlOHRDWk9rWXVPcVhXUWJZNGdkZmRDTFZoT1ZnRE9vQ2VQRFpZcHRvMUhQbm81Q2FNVUlMNUVzS3BmNzFaajRYQzFCVGxRams3MnBLVjhUZU9JclhvMU5FNWFTLVpuSjhCUGhqdk54YnJ6b2pHT0swQzRDRnhoRDJPcy1B?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-20T20:01:22.830948+00:00",
     "sent": true,
     "items": [
@@ -1081,6 +1065,27 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Anthropic заблокировала предобучение LLM — сообщество ответило запретной лицензией - Techora.ru",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1NzTEJoVXRqNmI0VndmOGxDMlk1ay10ODIxcTNNdWFVYndYQzhsTGJHVF95QUFHcGFiaDdkX1ppRUVCVzJsY2NiNkJsWGpzcmczQkZSNWRLNV9Cc0s0MDU1WktUbDVIeXQxaEtFZ2dON0d0SFBLYkFwbzdud0x1eUFINktDUmlXLVJzUGhWQS01WFZOYlRfUXU0WQ?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-20T14:23:43.018378+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Переговоры по Украине принесли неожиданные итоги к концу 2026 года - URA.RU",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fVVBpc1BKVFczTEpEdkNFNVJZX2ViZUxwVm9aZWJyZk1pNkxjWDNlSU9KNmxMQ1Fjd0YtZnlHUGlpa1VUaUFUTjZNRko?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Военэксперт ответил, зачем Западу перемирие РФ и Украины на Черном море - NEWS.ru",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWDEyVVBnTi12d1ZpTTNLdU55YlVucFI0SFVHODJjT3FZNTRYb3M2ZnBxdXV0TjdyWklDdV95eWFkdWNxUFQzbkJ6NGxyNk9nUTN2WmptcTdxcHk1NWNhZjJJa1dOU3N5WE9ZY2FBQlp6UEZzMTZXVW9kWmpMR1hHUGkzd3IxaHRoUDZTdjZqOERLalNnZFlMTmtsc9IBoAFBVV95cUxOVE1RQXJrTVM0UjlsTEZycXJvR045djMxVTlNV0VrdE1WU1dBcEE0YzJmWDlFTl9YNDhkVEM0c1ZLY1NBckZBNmRwYW9kSnJBUE1mTjBRMS1ZVUstTjJ2Y1RMbXFraFhVRmFpcDdVMWFmS0c4eGRuTG8xdlNwaEpRTmtNRFdyQjNyMkRuZ1NyZTJyXzg5LVJEUjNhU04wcVYt?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Кен Левин объяснил, для чего использует ИИ в разработке игр, и запретил ему оценивать свои сценарии - Shazoo",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzByQjh4MzY0REQ3a3hhM1RpOUtFYnVmX3dSUlQxdl9QeEVfMVhZMDhnVlBhOEtsSXE3Q2ppWks2Z3Z0cU53X1lIRXp0UEtSQkxCRWtYRUQxLTEzTnZYYU0tbzJVbVZrbmpUMGZYYVEtZVVPb3hpbFB1MDJRYk10ZXUzczQ2QXU1WWhrTE9ZbWJRbkswTGM5enBTR3pMWEROWl9yaG84b0pRNkVUSng0UQ?oc=5"
       }
     ]
   }
