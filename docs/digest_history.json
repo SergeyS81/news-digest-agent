@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-20T20:01:22.830948+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "OpenAI releases chemistry benchmark showing AI’s uneven drug-research skills - Superpower Daily",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObkRLalc4OW4xTnZYVU9IM0R0c1QteGVWRWhpSXVSaU5WcFNRdDItaV80ZWFFem1SR0JpdWFtUG5LWVczVnhMYmo0ZEpqNVR6ZjVOSDhMdk9yV1hWZkFiNERJbFN5dE15UktQbHoydmdUcHY1c1NYVGNDSl9RVG00enFTQTZOd2szR0Q5WGFCNkNMc3Rpckx0aF9jazlzOWt6NGpyUVFhSGwyaWpfYnJj?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-21T01:25:09.574292+00:00",
     "sent": false,
     "items": []
@@ -1091,6 +1080,11 @@
   },
   {
     "run_at": "2026-12-20T19:15:22.821760+00:00",
+    "sent": false,
+    "items": []
+  },
+  {
+    "run_at": "2026-12-20T23:25:02.026919+00:00",
     "sent": false,
     "items": []
   }
