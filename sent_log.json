@@ -1,20 +1,5 @@
 [
   {
-    "id": "f521acf67f46a3e5",
-    "title": "СВО новости: карта СВО, события 17 декабря 2026 года, переговоры России и Украины - Life.ru",
-    "sent_at": "2026-12-16T21:39:45.329345+00:00"
-  },
-  {
-    "id": "a935ff89be55e62a",
-    "title": "Стало известно о готовности РФ продолжать переговоры по Украине - NEWS.ru",
-    "sent_at": "2026-12-16T21:39:45.329345+00:00"
-  },
-  {
-    "id": "673213dfd7da11de",
-    "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-    "sent_at": "2026-12-16T21:39:45.329345+00:00"
-  },
-  {
     "id": "9d3738f5cc87e94a",
     "title": "Хирурги РКБ Татарстана в Казани спасли двух пациенток, разделив одну печень - Newsroom24",
     "sent_at": "2026-12-17T09:38:25.242976+00:00"
@@ -103,5 +88,10 @@
     "id": "dac1809888038481",
     "title": "Anthropic releases Rattle, a language for proving software meets its requirements - Superpower Daily",
     "sent_at": "2026-12-19T15:50:33.417171+00:00"
+  },
+  {
+    "id": "cd53bf51e417acbf",
+    "title": "Anthropic заблокировала предобучение LLM — сообщество ответило запретной лицензией - Techora.ru",
+    "sent_at": "2026-12-20T07:56:58.452627+00:00"
   }
 ]

@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-20T03:02:43.680474+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-20T11:24:36.642666+00:00",
     "sent": true,
     "items": [
@@ -1077,5 +1072,16 @@
     "run_at": "2026-12-20T01:49:57.433226+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-20T07:56:58.452627+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Anthropic заблокировала предобучение LLM — сообщество ответило запретной лицензией - Techora.ru",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1NzTEJoVXRqNmI0VndmOGxDMlk1ay10ODIxcTNNdWFVYndYQzhsTGJHVF95QUFHcGFiaDdkX1ppRUVCVzJsY2NiNkJsWGpzcmczQkZSNWRLNV9Cc0s0MDU1WktUbDVIeXQxaEtFZ2dON0d0SFBLYkFwbzdud0x1eUFINktDUmlXLVJzUGhWQS01WFZOYlRfUXU0WQ?oc=5"
+      }
+    ]
   }
 ]
