@@ -1,10 +1,5 @@
 [
   {
-    "id": "8277d548a38408ea",
-    "title": "Зеленский предложил Трампу продлить перемирие после 8 января - БИЗНЕС Online — Новости Казани",
-    "sent_at": "2026-12-18T19:41:32.825059+00:00"
-  },
-  {
     "id": "dd755405d0627085",
     "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week - CNET",
     "sent_at": "2026-12-18T23:36:25.565768+00:00"
@@ -68,5 +63,25 @@
     "id": "ceed701e2aa6ade4",
     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies - CNBC",
     "sent_at": "2026-12-21T14:57:06.946632+00:00"
+  },
+  {
+    "id": "e9b7064ae0ae2d6a",
+    "title": "СВО новости: карта СВО, события 22 декабря 2026 года, переговоры России и Украины - Life.ru",
+    "sent_at": "2026-12-21T22:30:56.779169+00:00"
+  },
+  {
+    "id": "5436e3ca9df24658",
+    "title": "Anthropic latest launch hits Autodesk, Synopsys shares Monday - Yahoo Finance",
+    "sent_at": "2026-12-21T22:30:56.779169+00:00"
+  },
+  {
+    "id": "5a0dd56f9a62ee3a",
+    "title": "Anthropic releases more than 250 AI-generated biology conjectures for scientists to test - Crypto Briefing",
+    "sent_at": "2026-12-21T22:30:56.779169+00:00"
+  },
+  {
+    "id": "54ea67af4ec693f5",
+    "title": "Anthropic releases new Claude models with 3D design tools and unchanged API rates - Superpower Daily",
+    "sent_at": "2026-12-21T22:30:56.779169+00:00"
   }
 ]
