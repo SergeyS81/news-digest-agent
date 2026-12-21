@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-21T01:25:09.574292+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-21T09:39:02.781614+00:00",
     "sent": true,
     "items": [
@@ -1087,5 +1082,26 @@
     "run_at": "2026-12-20T23:25:02.026919+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-21T05:21:04.248200+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Значимые новости рынков",
+        "title": "В ноябре спрос оказался ниже ожиданий бизнеса - разрыв в оценках продаж достиг рекорда - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQ3NmOE9xU3dPQWstbHNkYjltQkhrRWREQ3ltOWtoeVFOZ01XbW50aEJHaDdFc2FMdjA2Z0tJbV9rQ0FHLW1sS2d2ZURxNi1WTzdWZdIBU0FVX3lxTE85Rk5qeUk1eVo4VkV0VTlOS0JJajd4azFDSHFURHFtZ3Y1UEl5dnpIWnRMQS0tYVZTVERVZ0JyMkNIYVZVVzNGYUZUYjJDVE9KNzN3?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Дезертирство в ВСУ, удар по судам у Одессы: новости СВО к утру 21 декабря - NEWS.ru",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEpSTWRTQjlSMzBUTGI3UHpsakQ4YTdEUm5GSno5NWNRai00eHNNaFJOd2hrTlFmcXFHWVdfRTg0VTZTbWswd0JHT1NPcExJQXNmOGNTRWV0dWJnOXJPUmx1SXhrZzNvcm50d0EzLTlrZ0NMeHhvc1lickFneWd0aElhMlA3bGJnR0pXc0RtS2h1T3JtdGZzVzRYeGrSAaIBQVVfeXFMTUJFWlBVOHFnckdmVlNJdFEwVlVMSDdtMElDZ1RwUi1GY1FON0pubW9LUFJ4Rk5xMGpVNEszM21LR2lHWEV6NnlzcElKcmZEWE80YTdFTTZsdk5aNlRpN2lmVjNfaXFfQV96eDAya2FDX3BheG5uT1FQZU4ydEpoMG0wWkY2Q2dLUXF0MWdHRVh1SlU1ZlFXaWtkVHNqUU9ycnhn?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "В Норвегии призывают ужесточить регулирование использования ИИ среди молодёжи - АМИТ \"Ховар\"",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjJSTjVqREhwcHlVaFhZR1pXaWZ1VGNndVh5Ql90YUIwc2w0dC0zVUdEX2JoRzV3YXU2RTFkQWxkSWVhT3YtR2FCQ2w0RVp1RVpORG1iSndKVUpQOUExQ1FiZlZ1NlJ5UVBNNURwVDdvVnkzY2w4bVZZZDlvRjRzTFZBT3A1cnhXNWxNZlpRRk15X1VqMURXeUVVUF9MQWFZbElXZnRVMHFTQXltemxBY2pn?oc=5"
+      }
+    ]
   }
 ]
