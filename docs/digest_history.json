@@ -1,15 +1,5 @@
 [
   {
-    "run_at": "2026-11-21T23:05:39.603310+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-22T03:03:55.193553+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-22T11:10:04.441603+00:00",
     "sent": false,
     "items": []
@@ -1126,6 +1116,17 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Anthropic releases new Claude models with 3D design tools and unchanged API rates - Superpower Daily",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWk1MVHdOV05Zc3dKU0J3N2dDSFRQNVVuN1N0bEZpUE90UE1TMGZBZmdzc2FUazB6a0Z6VVFfVEc5UUxrOXRZWXdwTVZ3ZWVOZjJvQkJBNzNpX0Zra0h0VUk1Vk55c1cwbWlVaUtWRGhUNW9HNGVoZXQyeHVtN2pOVHFPX0gxako3ZTF0cjFwYkF1WE1kQmJoamhzc0dzSXQybl9zSnhvazR1UlRJLVpqVEl4MTE0dw?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-22T03:50:59.030651+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "OpenAI, Anthropic Launch New Models Amid Safety Fight - Briefs Finance",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWhtdDZtVFNoRERjTDQ2SU9MaHlpZGh2RGlTWWVBSTFUOTNUY3RPM1JxTFpHQm9EVVQtR0xxa0dOa3lzb2VHZHI4dU44dVktQXdYRGU4UzZvUk5DLXhhRl8yYmRsUzRXckNwbUhTSEJtRFU0dWJ6M3Q1YjI3WlBTQkhSUkMxTGZqUTJmQnRudUdHdw?oc=5"
       }
     ]
   }
