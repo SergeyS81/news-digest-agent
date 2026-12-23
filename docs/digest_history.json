@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T19:28:44.436546+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-23T00:46:48.121955+00:00",
     "sent": true,
     "items": [
@@ -1156,5 +1151,10 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wTncxUnlHR182VzZPLURpTG1mR1ZlNmVFbWZxdUlGdHlOSFNaeEllUTRuYjVYN2pueTBxck5PQmxHZVNxczJzNXJySi1iMXBwLWdHZ1NrLVNQREdaUHRxX00tVl9aZ1V1dS1yaExXR3Nzb2RPUkI2X0QwUWpRX0k?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-23T00:23:24.766832+00:00",
+    "sent": false,
+    "items": []
   }
 ]
