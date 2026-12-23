@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T00:46:48.121955+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Активисты отменяют создателя The Binding of Isaac за «нейрослоп» в событии, приуроченном к релизу GTA VI - iXBT.games",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYkt5UFI0d2lRa2RUS3A3UXQzbW1UMndMSE8tWXVHY1RxdDE4by1Wd3pvektGUnRJUnBKdzVUX2tac3RLc214WkUwWnJmb0NPOG1PZ1RySUVqdmpiZklIWWw1bklBMnpzc0RkTXI2bjdFMFpSVEVTSTZReWRYNGpnTkFxZlRSUl9Lb291THhhTGYtS1VLSFVWcHY3Q3p3NGNoNlM3blREZFFVZ2FQcGR5Z1lZVlVaZXV3SUtPa29oTF9VdzFFdElxWGNLVkI0WS1uXzNwVkpNYXZnRWJV0gHiAUFVX3lxTE1CQVZmZ3ppNXZSZV9PaWN5TzlweWtnNHFERjNGZWtkUUhPbnVWRGxMUUlmbnl5bmN3UEFWcWF5bENRZjZMdkJrdUFUc0dpWHNPVjNRYzVBaUk5ejAtMVRnWVI0R1g2X1ZzYjUtYno5N3pfOXVuOTdTVzRyeGlXbTlYdmhyOWRvRy1aQWt3Tms3VG1KVk1DNWthYk5jYUMtaVZ0Z0RjcmtUNjB0RExkQVRyLW14ajRkcGpPM3NSTUFsaTdkZzFFMjdqQTFNQ2o2MFlueHJZRjhtTUtjS0tkYzRwMmc?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-23T08:55:54.093837+00:00",
     "sent": true,
     "items": [
@@ -1156,5 +1145,21 @@
     "run_at": "2026-12-23T00:23:24.766832+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-23T07:07:53.748456+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "ВС РФ нанесли массированный удар по предприятиям ВПК Украины - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVAtUzRPMWxEeWEtOW8wSTNhSGtpeUdiVUVzazRmMy1BeEZXaXVXTXlUc2FVWDQ3Z0ZvWXF1cnczUlAxUDQ0b0JPdWdLdmpkd3l0QW5DT244WThBd1d2ZlhVVGV3eVhJblZ2QjUtOVlVblpfQVF1OXIwVEpEa3BtaEVwMDh6YWZMazd0OW9Od3M4MzFVQ3RldE9lWm4tN1A0amdpcFVR?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "ASUS выпустила плюшевого ИИ-робота, который замечает людей и сам начинает разговор - Компьютерра",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb1g3bXBUb21CNk5wM0VFdkgtMGFXOXUwRzM1RVlja3R5TWR4WEoxWjk3NU94b0xwMEhTbVpQYkxhcnBjUkVmUjFKeEdLY0NGTm5hQ05NMy0zd19nTXVSTzlBeWlwTXVLYVBvZk5NZVduQ29VQnZsRTl5X1FzeEJwRUxRcVc5SXRfaWdXZTcxZTVYMFJWRTFKY2xTRi14WWhneEZ2VFRyWGhpVDlCbzBuUnF4VTZZMlZJbGJHRg?oc=5"
+      }
+    ]
   }
 ]
