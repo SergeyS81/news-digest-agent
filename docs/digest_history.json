@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T21:14:44.538880+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Соцсети: В Татарстане олени вышли к трассе М7 - БИЗНЕС Online — Новости Казани",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wbTdaMHozRm9YRGN5UnltMzJ4clBaVWJjZXAyamJpVnhOTjJBUUFFSmhORVN0Z0tkMEpySlpEb2txN2FzcWJVcW1LcU9kOHo2eUVBeQ?oc=5"
-      },
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "СВО новости: карта СВО, события 24 ноября 2026 года, переговоры России и Украины - Life.ru",
-        "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFAtQlpZT3ZLWUJlUzFUdDUxZnVTZzlmNVpBajlIM05ZVURSUDI0T0lUUEpyZ0todG12VUk3VlJn?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "coMind запустил AI переход в компании «ФК Гранд Капитал» - Пресс-релиз.ру",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92elBtRUhkZUgwQ005cFdxSElsRmxOQUJ0bTNsbFFna1Zab2Qtd2c1MklHOFZCQ1I2YkZqc0lkN0xlZy1DVHAwS1JnMjRjNG5VeDM3QWZ5Mjc1WWNmcUw1dVpuRGoyYWRodnlOSWI0WlVzR1RMYjVFLTRwcU1IZw?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-24T05:56:16.828676+00:00",
     "sent": true,
     "items": [
@@ -1169,6 +1148,32 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Anthropic Quietly Releases Cryptography Research Notes; Bitcoin Briefly Tops $49,000 - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3aExaVjlnRzJ4bGhuN2g0YUsxSHdfRFhIcm5wZTk3YUdMT3ZJbmVOWEwtalA0aXVDbXJ6MWs2TVZMNDh2VFBUdEt6VFNwSkFHUVlwd3cxWkphWEdDOG1VX0ZBRG1qTm1UemQyQnZqWnhZY0hjbkE?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-23T21:15:20.582020+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "СВО новости: карта СВО, события 24 декабря 2026 года, переговоры России и Украины - Life.ru",
+        "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE90S1dsdW05NThaNjk1MzF3TXpYMy1qcFJJLVFWT1FIZGFVd1I0Q3gzQ0tlRzdQaTdnQ09YdW5n?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "В зоне СВО началось рождественское перемирие - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUDZpekdEYnpHbDJjVnNhejRQUHV4VjN5bl9OUVBsSXdLUVlrdjZERHVqTEMzNDhSMkFsaVI3X0U2LWFfa181LUVfMGdPNVc3dml4bERmQjFpc2xGc3ZoODR0aU1hMVJ6SW9udlcwQlZzQXJtRmJlUDZmWUtDMDFsY2EtczktcWM1Vm02Qzg4cnREX1M5YTJ5VkJhZTVJX0RGNlB30gFTQVVfeXFMTWJSS0JyUlFVd1lvYlZucTgtLTBqTVozZHZFdTc3bFFtVGV1RFYxN1R3SFQzRzV3SGt3eWVmcDQ5endWa0hCQy1VYXRQRXI1T0tpb1E?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1AxLWwwdTZMbmhyZzNBY2l6WFRWYTdrVmhZZF9uaXozakJFSks1SnFGbmtnRFdNVmJTX0p2dlFFMnc4MHBOT1MyWFdrYVNVTzJhZnhrdlBRUDhZZ2FqVGxFMEUzeG1vOXNic0l3VDhIckpwSTZtUDlBel80RFU0ZmRlcXpKT2dvZXc?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Anthropic releases new Claude models with controversial AI research restrictions - Modern Ghana",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VZlM4RFJ5S05mbU15bG5tQUhEUG9ZRFJKaWVSM3MxVlNWTWItNzEwb3NudEpiU1BSWno0d2wwaHZ5NFNCWTB3OGNwd0tycHZYak42SUVONUJCN01yZEJV0gFcQVVfeXFMTUZJZXdmSWRKNDcxd1ktV3JLUjBUMnprY24zYXlCSFZWWmJDalJxNldqOXFkWVhwanBJcGNLSVV5X25FWHJMX1RmSkFNaW9ZM1lGLVRFWWFNckNOVEg?oc=5"
       }
     ]
   }
