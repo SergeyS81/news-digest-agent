@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-24T17:32:04.421520+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Tidal запретит всю полностью созданную ИИ музыку ради справедливости - Euronews.com",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUtFS0g3Z3FqSkxZWVRVbVVxU1RHRXVnSzQ1Q3ZyYmhPZ3lsWTA5VU5IalRiWEd1eGlnRVduaEpRVC0zNWlLY3N2RFltU2x6UEZaa2JFbzdKTy1rUGJwTE85a0F6N1JWTlhxWmhFRFRMZXUxRFdWenhCbHR4WmJwWTFpcHE2QWpPV3NlcTgwQjJnZ0NncXlWcUwyNE55d0hwR0xFYkN5bFhIUE82amxhcERuc0Zkd0I0RXp0eGFmNnBCQQ?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-25T02:18:59.788864+00:00",
     "sent": true,
     "items": [
@@ -1209,6 +1198,32 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "«Алиса, запрети мне кредиты»: ИИ «Яндекса» сам сходит на Госуслуги - BeInCrypto",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjNUVsUUM5SzVVN2hieGd1a3hHSC03Z3Q1NC1NN1drYWN4YVU2cF9sMGJuNXR3QkFIRTEzRGFMeU53THFMUFpOeW43WVpHcmllY2RmQ3J4M0dUR00?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-24T17:40:04.265163+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Итоги дня: в зоне СВО началось рождественское перемирие, экономика Казани выросла до 2 триллионов, в столице РТ закрывают старейший роддом - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00cmhldGNOQlNKeGM5S0p4aGJpMVAtdmYySGtWZHhORlEybFFUTE5kQWR3X2h0anhMZUNPbEhBaVJ5R0R6M0JWVm54UE9qSlFaaHVjTw?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Решетников возглавил наблюдательный совет ВТБ - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Kdk56eVdDN2s4eXZSa2xBT1g4ZFM2LUZVTEFwaDF5ZXBSXzE3eDF0QW5xa0liNU5hd2hfM1R4WkU4cFpIQ2tDLVBnb0tOcDNfVkluVNIBU0FVX3lxTE5ranVDRTFlaTVtblozZ2U3YnVGOXpXMVN6d0FkMlhMSEdOOUZEc2tVajlZWWwybElqM2RnZmd1S0FCejRwaDVBdVZSUEVPQ3NvMENN?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Путин: Перемирие в зоне СВО соблюдается обеими сторонами - rosbalt.ru",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXI5Nl9ieDFHSnJyVGNVblVveGVzRDFSZUtFcWRDRWRuUDF0Q3MyNE1tb3BpWkViYnJSdFRsUHdjekJSNjdPSUdVSU1GcWUxb2FPRjdfYU5KeEpCd1N5V3ZzRlkxYzhRTHBzalZiamdxMy1VblFrcF9OWVhvUThNdmY3ZVM4a2d4bWZxd1hUdVJvT1VvbXZTYkpEM1V1Wldra0VJQW1ZSQ?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Путин: перемирие соблюдается с обеих сторон, есть лишь мелкие нарушения - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyNEVQNjlFbHl2NEIwdnh4dzh3Vkdsak14bVRZZXVDQmcwLVZiN0VLVkVBelpSNUhhaUhqWFF2RlhqSzZmSTlzRWk1T0FrSzRrR2pPedIBU0FVX3lxTE16NXV6R2JVeTlsRHhqR2RDYzhHQmRYc2wzR2FIeG9sRno2RXdDQWYzSnJidUxUUlBadlFuZnh4V1o0UGhEdVZjZDNSajFvdE9WOUlN?oc=5"
       }
     ]
   }
