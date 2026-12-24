@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-24T05:56:16.828676+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Госпиталь ветеранов войн в Казани ожидает капремонт за 59 млн рублей - Газета «Республика Татарстан",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTFxalk3Y3gyNHVWR2ZaZXozZ2lqMmtsaXdZbUhtMkJzSU84cWc0WnhJMTV3T2tpYXprS0lERUE0RnJONE0yNVlrLVhDLThfbTFJUWZEa0VVcGhGQXVHZ19RMnNFSXFYTnp3YTQzQWxyMndEeDhyaUxUc3dLVC1INlFON1RFTE83aTlkRS0yRWViR1pLU3BndFVrSmN2aFFHdHc?oc=5"
-      },
-      {
-        "topic": "Значимые новости рынков",
-        "title": "Капризов набрал 3 (1+2) очка и установил новый рекорд «Миннесоты» - БО Спорт",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IV183X3lFSC13NFlTMlhLS0FyRzZVMEJTbXhUcXBzVTRnRUdUWlp6cTh6SVpYNWM3M0RMekR0UEk5WFZGV3FsbEN3cHN0OHVNdmtib09qVQ?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-24T17:32:04.421520+00:00",
     "sent": true,
     "items": [
@@ -1181,5 +1165,51 @@
     "run_at": "2026-12-24T02:27:27.203018+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-24T10:07:37.731004+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "«Выписка» под Новый год: как в Казани спешно закрывают один из старейших роддомов - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16eld0MTlDOEJQS2xpMHB0N0RNOUljVTF1dm9HWHU3RzMySWYyaFdfUXhoQ25FSjRCQUowdDF5YkZIZ0lfTEs3VXBBTlhIczN5WG1V0gFTQVVfeXFMTXp6V3QxOUM4QlBLbGkwcHQ3RE05SWNVMXV2b0dYdTdHMzJJZjJoV19ReGhDbkVKNEJBSjB0MXliRkhnSV9MSzdVcEFOWEhzM3lYbVU?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "В Нижнекамске хотят с помощью ИИ выявлять медиков, некорректно общающихся с пациентами - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CZG5RTW1rbjMwR00yWVlLVU9IYUZWTlRaR3h5TUd0Q0YybFFEV25xZXlBSEpER3ZjTE1DNkZmOG5FLU15U1ZpbDFQNi03dlJYTG5qS9IBU0FVX3lxTE1SOFdEUjhOQ3RUblo1WXhVbXlLMnhoWms2QkxQbUpWUEp0bzdSVVp0YllZbE80ckgwWTlKMWgzSURSRFJfYS1ENUxuVjhoaXlqZFJn?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "В Нижнекамске хотят присвоить имя Шаймиева одному из городских объектов - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOYTNjUHpGYTZHcDRfSnBxVDV2cUlJM1ZfVkpSTV9XSnpDMExJc0lQaVhlRHRia3ZEN0lGbVZaTXBQU0NfVVJ1cVB0bnJiWEoxWGNKcw?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "«Газ не прощает беспечности»: газовики о безопасности в каникулы - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkhOQzdPWnpxdko1cDNRclpHVDVTZlJHdkc0enRXRWU5akEtaVpTLTZJcEs5UmNucEh6RmdhdFRaV0NkWldGbnMwTkZfTHZqelZGZXdvVFlkbXRoSmtiWW94cjR4elppWmJ4NElVbFRDVURKMWhmOXFTemZER3NCYV9YQlF4OERLY0RNXzFDa0x6MjdwOHVaSmNBYThENnFPa1J2YzBWNA?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "ВСУ 346 раз нарушили Рождественское перемирие с момента его начала - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0doZ0xSS1RGUUZJRGw0M19NR0RBcW5GX2NRN1c0aEV4OFVCa1ZNdlFGQmVaYlpOWDFtZTRRNlBDTG51WGcwdWU1Yk9yN0RuWnA0ZzJzLUMwN0pVZ3JEWk5WUlJWNFlmX1ZLQ2hDZEV4Mk5yNm1icXN6NDNIb0JkUGM1X0xRMV9WQXNTaUdyOVRCNFZSZ2JOeHZ1QjVNM1paR0o3anFRMnZPdkk?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Яндекс добавил в Браузер ИИ-агента: он может устанавливать самозапреты и получать выписки из ЕГРН - RB.ru",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZW9WMXNXV25uTG01N0t0eUVSbFpjNy11Y2o4aDRLZTM2SXdWajBzZFpEWWRoVl91Mlh3S0cwZ0l5cE9hUlg2bXhyVng4LXl4M1F6VWpnVlF5UVBGSmNINXQ4S0wwY2oyQ0NYZkliam55ekNXbk1KVnJNZkVETFBsUGVoZEg2VkJjd3JjM1NiVXZmekpRb2JFX05NamxaR1V5bTZocXBVRU5yaXhzSWJaUVh6eG9SQjRXRWppeHFUVlhfTXF2a1E?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "После серии громких релизов генеральный директор OpenAI предложил создать агентство по контролю за ИИ - Дзеркало тижня",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQXBQdjlscENfSWZlLS1tOFhUb01nelY2SkpDejZfNUM4TVhVRHN5UjJ3MllVcTE0Qy1zelc1RUQ1eVN6cVpCWHlpUXluNTkyQ0VrM0RIR1FUTmY5b0hDMGxEY2JYM3ZzelA4ZFNORTZPSVBuYjJfdGQ3d0MwWU9BNkF6S2k5UkxWY1lDSDRPYVVjQmZJa09QMXhiX3J5dUFxZjJIT0x1SkdaeUxOVlRGU1RHdUdWS2UwVDFZTU1Bd2R6Rm1TWGtidUVFRXFaODTSAdQBQVVfeXFMT2Y4NVpwOHZ4dlI4a1dWUVZUYjdnSlYxR2t5NjR4NlJaQnRjekV4Y3JYRUZGSTJQN0xNbHVKeExHOGNuT05mbUswY1l5dk9YQmVuR2F5aW5DdHEtR2VQWVVVbXZ0T2x2bWZxX3BkNGx0RVZ0X3JuZENKeUFOZlZQTXZJV1lUMENoYktJaUJVSVMxZkN1N3VQeXhlMzRTeFE2U3VwSDlKU3Fqc2wzeTQtaUhaU3hjZmIzR0tuSUhVRHRqdGZ4bFJKYzVXT3VUVVJlcENNdXc?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "«Алиса, запрети мне кредиты»: ИИ «Яндекса» сам сходит на Госуслуги - BeInCrypto",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjNUVsUUM5SzVVN2hieGd1a3hHSC03Z3Q1NC1NN1drYWN4YVU2cF9sMGJuNXR3QkFIRTEzRGFMeU53THFMUFpOeW43WVpHcmllY2RmQ3J4M0dUR00?oc=5"
+      }
+    ]
   }
 ]
