@@ -1,31 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T22:26:22.710755+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Мировая политика и СВО",
-        "title": "СВО новости: карта СВО, события 26 ноября 2026 года, переговоры России и Украины - Life.ru",
-        "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9ndjktR0Y5N0pPc2tEVW9qVnVrZlBqanJ4SV9vLXlaTHRQY0pWZkVWangzaldhcDAycHNYNEt3?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "AI company employees warn internal models are too powerful to safely release: report - WKEF",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR1k0UDhWeHY4NEdmaXpBdFpGYVRwQ0w1VkJYMEFGb3FEaEtmdkVqRy1SVGh6TTB6T1BpMzB3d0VjZUE4Qk41UUlrWE1xay0zNklVNUF3SU1nVFNyd2QxOVg1bjZuRGg3WGtaYkQ1QW9ndXNjQ21xcEhaWDBJOGRTd0FUd0V3a3p4RjEzcG91RGxBa0xfRm1aaWh2am9RUy12SEViaGZ3aFBPZ1A1dXpxVWpaUjRJOTJZSXdtcDFFTzVWWmJzNnhIb05kemlQOHJMT216cXZ0Q1BXakE4SWRTMw?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "When will Claude Opus 5.6 come out? Anthropic has set no date; here's what its past launches show - Nacionale",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSF9uZmdpQmRaUmlvb0xXdDVNOFFhZXVoN3A1eUI5Q2pqcVFSRDI1TThTWXZXSVRGV0pxUE05WFpIeHVGZ25JOWF4WUhPa3A4WUx4bHlnWld3dDZJbVFRbW1uS0NEam9tV2dKbEhnOWVuc1FHNVRNZlNvVXJIWFZSUVFjTnFaWW4tcG1KRS05Yk01S29UZVR2SkdqaDY0LVlYXzhYSFNlQ1JTRU0yX0E?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Are AI models too dangerous to release? What Anthropic and OpenAI staff are warning about - Nacionale",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUllFa3RaMEdGVE1xamJUakRpNnNaWXpPYkFjRkhhLTdfczFfVVhuQTNMLTNLWDRybUpOQmpFQUJKVFFQeEl3SzZKRUdaSzZ2MWlxR1hmT1NINnBBa09HaktPWXBfYXh0M0p5bFFaOXNsWVZNVEw2X1laOVpZam01LW5NRkd3Tl96cDMtYTFRZWNNcVcxbE02Z1k1ZER1RmUzRThJUWtMU3dVM3FUMEEySlJqZlg3YzgtMmtEUHItMA?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-26T04:56:50.796750+00:00",
     "sent": true,
     "items": [
@@ -1273,5 +1247,10 @@
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkt1Qk8ySHNkV2JqMk1OcVhWeGh1Rk9yVmJHVnNfeFdQSDcxRmRZUllwZWdMeFdYZ0dxdWtVbjlrWjd4LU4yS3JpdGJCOEpZeWZibkhHdzNlaVBVWGZQbXdaaFkxLXpBNnpKZFBhTXJSUjJ4VVZKSlIycHJlQmxpNUxDRHUxUlRzREJNNUFQMy13Y3ppTEd4bmVIQWpCN1E4OWlfWWkyblRZRVBzN01PYkRfMjFKQQ?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-25T22:45:38.148248+00:00",
+    "sent": false,
+    "items": []
   }
 ]
