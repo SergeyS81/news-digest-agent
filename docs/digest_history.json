@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T02:18:59.788864+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Staff at Anthropic and Open AI sound alarm on advanced models too powerful to release - SiliconANGLE",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXpHa0RwVHVTMDFmaVpkVzZBRmNxdmJuTVlPUDV0UWl2c0xzeERhY1VyQ2x3cng4QTRpMTB2MzNnclNDOHJCNWhSNlhsY3QxMXFxU1dMYnBLNVVBa3RiamcxMFd4cVd1ZFVOcFJEcVFNR29PR051c3NMRllTczlqVUlUUzVGUDBObmZJRVplbkZTVlRVdlZFU014aEJJTEVwM1lfYWpydU9LY1BraG1vNjZoY1d1S2g3U1RsSTF1RQ?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Breaking: Ultra-Powerful AI Models Pose Severe Release Risks? OpenAI & Anthropic Launch Internal Discussions on Halting Advanced AI Training - 36Kr",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hM29aZ1pQdTlURVJQWnVRZm81TlZlRjhDdVNMd0dfWlFtS1FJZTJ0Q1NKTzY3eUhRRGdJZGwyTFZfOTJXLXlieUVhOHJhWVV1YzUw?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Saudi man suspected of spying on OpenAI released on bond - The National",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHMxMXlmOE00T1VfemJNYi1OUHQ2QlJ6S0RKVGk4cHpwNzk0emNPcG9RdlViQjFnY0kyZDVEeWJja3FReTZJcldhLWllQk5kcVlQaFJZNXZyV2ZhOS0tQ3l0am8zM1RkaUhqRjZEMFlVekFOMnRiakNYeW44REdMNEZRalRoS0xYWC1xSlYtM2Z5ZnFKemc?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-25T12:40:42.736167+00:00",
     "sent": true,
     "items": [
@@ -1245,6 +1224,17 @@
         "topic": "Технологии искусственного интеллекта",
         "title": "Anthropic shares hit an all-time high after Claude release - Forbes Australia",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RNVFZFWEZkTkU2WVNzY2QtXzY3bzF0UG1XR1VCemxiMWxjMm1KNGhMRGlOOV9SS3hGTF9kcnVtQU1GOWd3dXpwSTNNaXBEZjhBbmJVdDdydmxJRzFLMFR2RUg4LVI2YkZCY2poQ2Z6am9GNTdva3QtSHdoZ3dIX2VQMWsyRlc4aXo5ZzZtWGhHdw?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-25T02:59:52.846119+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Перемирие соблюдается: Путин - о ситуации в зоне СВО - Deita.RU",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5OGJRcS1nYmFDQjVQM3ZOeXZZeVo4OVYwN09GSjc5bnNiWjNfUTM0a3A5YkxqRXpaazBxd25Dc1d3YWNWcWc?oc=5"
       }
     ]
   }
