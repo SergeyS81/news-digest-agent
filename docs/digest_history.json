@@ -1252,5 +1252,16 @@
     "run_at": "2026-12-25T22:45:38.148248+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-26T02:54:46.079983+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Нарушили больше 3 500 раз: рождественское перемирие в зоне СВО подошло к концу - Амурская Служба Новостей",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnZBS1RaVlJVMzZRSjFsUDNuZFdDRUFDWDVMYnllX3Q0ZmY4OWFvYzlZYkdub2pLM2NqY3R5Q0VBZU5GQldyMHZGWl8wdUwwWVRVRy1zeWFrT0M0alFTTVhRZDh0amV5RWlpUTA3UXFxZ1NpQThZODJqd25jSkhqckZMWkZPR3c3VFF1aFVzYmw1bVRPeGtWU2ozdmdtRkk1bkJrQ2JfSnNwTWZ5WmpKYnR0Mk53UEZybnJrZzVjalg0QQ?oc=5"
+      }
+    ]
   }
 ]
