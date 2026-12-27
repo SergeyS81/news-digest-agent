@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T08:12:26.717792+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "«Полип удален – рака не будет»: как победить болезни ЖКТ до и после их появления - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnJYTXdUNjVjSHVWWUR2ckZUc3Q3cmdJXzU3STlMc3BNRl9WVGNVcnVpU05GX2VaUHd4Vy1lanVVcG5PaGY0bDlqdEZ1a1NaZURHMDlXajExbEVOU1FfektvU1RHM0tVSkFOc2JUV2pTV0w3SHh1T0lycGZfdFpKZE9vbVBuTzVKUEZlM2tFX3lhcTU1ekxYb1pZSVUzMG1XMDJ3MVMxZzlFaWRRNnRwcVNob0s0b3R0?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Швейцария: ИИ-агенты взломали двух операторов критической инфраструктуры - Techora.ru",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUJrU05wdTgybDQ1TENsd1U4TkxSVk93SkJRWjk5Q3NrUi1OVGtBNDYzMVUwMXJPV2V3dHFwekhubmExaV9rWFF4X0V2bW5ibTlBVFAyUjBkNmtXUWhkbENVcW1HZmlJd1FlRFQ4ZENvdXdQaklrN3hTcU1DZ1lFa2FkUFZXSFRZcGVR?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "В Казани с 28 ноября запретят левый поворот с Гвардейской на Даурскую - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclBMUmtDZjRiVWVpUzRBUmtKZG9HWl9WMjdzQ1h0SWFDUjd6UF9rYWJuTHRlbWU1WWRPbmJMcDBFRDFJV3l5a3JQaW1ZcjdiazBLXzRGenk2UVNWX2ozOW9jSWtnQ1dCdE9ZUVcxWWNLT2UyZmZ4MmNBS2hSanpRQmNneS1UZVc5a1dhWFFTdHdCaGYySlN4ejVUMTc3LU5wWVVDVk12QUt1cDdSUVRrYl9pQkE?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-27T18:52:08.033602+00:00",
     "sent": true,
     "items": [
@@ -1300,5 +1279,10 @@
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZyNEQ2V0RkYlZKWHY4SmRidTlGck5HWkZlbEEzNGZLNHJMaU0wN2xOZUhCMlE4d1ItWFRBRDQzUF9Zb0JObW8yR3pmWko4bVQ4dWtYZGVKM1lQMGRIb0g4dXZITmVFWXpQLUNrUXhxYTJUakNpV3BoODh2N2NmRXNaU2Etb3VCWndrX3VCbHRoRmdibnI1R0NxTzZGZlN5cHdmWVljYjlJWkg1ZVMySzRyMmQyU190ODdV?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-27T14:27:42.321208+00:00",
+    "sent": false,
+    "items": []
   }
 ]
