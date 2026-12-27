@@ -1284,5 +1284,21 @@
     "run_at": "2026-12-27T00:36:51.346630+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-27T07:04:22.761006+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "ВС России нанесли удар по заводу трансформаторов и электроподстанциям на Украине - Газета «Республика Татарстан",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkhQeS1SeGtTcl95Z3VtcDZrOGZhYjRONmh2U3F4Q2RqV1RGTS1pV3dtazRqdER0cGc4QmVfR01uQ0VqOEx4RWp2alJ2VWFWYWFST2U3bDhuOHVsbHVxUDhub1Y1aUt3Tk51dmlSdEltQ2ZtODA4WGxhdVBzZGp1bjFNSnUxTWpnLTczbTlMQ3c5eERpVHNFc1E5VF9BTlN4YUp6OW91al9wb3k2T29yRm9iMms?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "ВС РФ нанесли удар по вражескому заводу, выпускающему силовые трансформаторы - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZyNEQ2V0RkYlZKWHY4SmRidTlGck5HWkZlbEEzNGZLNHJMaU0wN2xOZUhCMlE4d1ItWFRBRDQzUF9Zb0JObW8yR3pmWko4bVQ4dWtYZGVKM1lQMGRIb0g4dXZITmVFWXpQLUNrUXhxYTJUakNpV3BoODh2N2NmRXNaU2Etb3VCWndrX3VCbHRoRmdibnI1R0NxTzZGZlN5cHdmWVljYjlJWkg1ZVMySzRyMmQyU190ODdV?oc=5"
+      }
+    ]
   }
 ]
