@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T18:52:08.033602+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Жительница Казани попала в больницу после того, как ее сбила BMW - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2ZXc2Vpb2hoVEJndmtZVGE2N2FfazBmWlBrOVpLSzBpR1ZjWE1CTkF1U0d0Q0lCZWItWEFIVVVKdFlLUkxTaEtoMUNhQzJuN0ltSXhpOTNnamRoZmwtUG9GWDRjSGx1YjVzdTdycGVaZnA1TmN0VjlFMDdVN0FwYVB5QkdpSTlDbnVzaFRrNHR5a1ZOUl9paV9TY1NVWDBmRkdNNg?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "AI Journey: Сбер и Axenix подписали меморандум о развитии ИИ-нативной разработки в России - Пресс-релиз.ру",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWYyc2NSSHRLc3VPYXJTZVNVRTEzRndkWEJLQTBrOTE5dzNjdmJIUE9zWTFmZnozdnB5a0N6a0FYSHRTZFhhU2FIYTQxOHRxam9INWxUZ1kzMFhzbWJPZVJwLUQwaDJLUWpFVEJHT0Jhc3plSXdMT0ZvQkZpX3IyVE5lSlZOanMt?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-28T01:54:13.209270+00:00",
     "sent": false,
     "items": []
@@ -1282,6 +1266,11 @@
   },
   {
     "run_at": "2026-12-27T14:27:42.321208+00:00",
+    "sent": false,
+    "items": []
+  },
+  {
+    "run_at": "2026-12-27T19:38:34.460837+00:00",
     "sent": false,
     "items": []
   }
