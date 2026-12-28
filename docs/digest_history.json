@@ -1,10 +1,5 @@
 [
   {
-    "run_at": "2026-11-28T01:54:13.209270+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-28T10:14:42.822199+00:00",
     "sent": true,
     "items": [
@@ -1278,5 +1273,31 @@
     "run_at": "2026-12-27T23:43:33.970675+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2026-12-28T06:04:13.082121+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Шесть человек пострадали при атаке ВСУ на Ростов-на-Дону сегодня ночью - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1l5Z2NWbEdaMzg3NGVtYU5aQnh1QzJsanh5VU55MnhGeGJvd2w5Z3ZsTzNIQ1FFQUZ5aXprdUUxUjBEZjJxUFBWR1lqTmNzRFM3UmthLVpCTmo0aGdiWm1LRTJJM25WZkRaOU1kaHU0YUpSc0trNm8zU3puTjlPR1J3MXVlTUF2ekNnYkFmUGtmX2JDLUlqU2pUMzVBa1Jha3RYY3BnSTI0TmtfYUpjdw?oc=5"
+      },
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Друг Айзатуллина, потомственный дорожник, а сын уже замдиректора ГИСУ: who is Mr. Хисамутдинов? - БИЗНЕС Online — Новости Казани",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wSkFmdWdWcUdya1FETEN5X3lQM2x0NjctUHpMSkhSbGFpMk83LWZITlhPTEVlR2gxMVRjdGY2XzNMZVVGblo4dU9EdlVSX2w4Vm9MM0NjM0vSAVNBVV95cUxNX1gtZHN4eVF6SDkzdDVmcHVrUEFLSWROTl9DamRiaXhjbXpydWRSLWhoOTJZSm1hY3dwMWNKN3liQlFzZ3d1cWtIdFl6MDYxYlJGNA?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "СВО новости: карта СВО, события 28 декабря 2026 года, переговоры России и Украины - permraion.ru",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSE9zbXJxUHQ5bG5NRS1NbDZjbklZRGhNLVVTSk9EbTFYSkVOZWV2enMteWFRYkw2TnlGcFQ5MElnc0pZUnVRakkwVGxhazNTc1otcjBXWWQ0bWpWeTJmUkg2eDFReVpMWWdFcW5mU2JBZzRJSnZ4VmFIRmJ1VW92cml0SHBTai04NzVGcmZYRVl6S1RmM29uNm9DQ1dpazFYT180TUUzQUY1UQ?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Россия вводит регулирование ИИ на фоне прогнозов о катастрофе в 2027 году - https://jurisora.ru/",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2xRWkRkb2pkNEJyNlo2V204VXg5YWw2NkVVcmE3ZWtOSGlSYmdCc3BrN1Q5eGVXVHJVa19sbGNoRWFSeVhneS1NNjNvR29tZFRFcjFWNUk0R2wwR2dKdlFtTkNRTU1Uam1teGlGajlQb0tSNVJ6Q0ZobDRJVHhDSg?oc=5"
+      }
+    ]
   }
 ]
