@@ -1,15 +1,5 @@
 [
   {
-    "run_at": "2026-11-28T18:51:53.326979+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
-    "run_at": "2026-11-29T00:29:54.754416+00:00",
-    "sent": false,
-    "items": []
-  },
-  {
     "run_at": "2026-11-29T08:39:21.709407+00:00",
     "sent": true,
     "items": [
@@ -1237,6 +1227,17 @@
         "topic": "Здравоохранение Татарстана / РКБ",
         "title": "«Это большое дело»: глава Минздрава РТ – о новых врачах, помощи онкобольным и закрытии «Груздевки» - Газета «Республика Татарстан",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjRHSkNYczQ2UGk0ZE5KbmZvaEctRkZVTDhOYVhidm8xZDBmUjFGdFZrSjhrUjNiNWZuWlNJUXg1YUVHWlNIdHY4blNVWVRxS1JJQUdOWUlTNFZjZXBNd0haaXJjd1I4X3c0eU45bUdIa0J5c2lDSExIUzhyTVdfMFFrejIwV0pjb0tKa3dodlM3ekVlNGRZSzg2V0Q1TVBSbEdpbG9CYmJXRTROWmVsMUI5MDFfUDdHRDZvSy16ZFc?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-29T00:59:55.045469+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "AWS and OpenAI Launch Managed Agents Service - PYMNTS.com",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMEhSTGJNakM4enl0M1VOZVp1YUVIZHkwTGVBVFByQzZybFZyaC1JUUo1dkFkOWI3X29EclhiaUExMGFJY1ExUnV3cVN2XzIwYWs3OXIwLTJUcVY5cGJZOE9Uejd5cE5xMS1qcUQzeGl1SG9SMGFSMWNPSV9SWnB3emIxZGFKZGdBVTNjWE5kQkQxUW5vU2NPVDRLczkxc1J2US1hRA?oc=5"
       }
     ]
   }
