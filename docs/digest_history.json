@@ -1,21 +1,5 @@
 [
   {
-    "run_at": "2026-11-30T07:59:30.200894+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "OpenAI releases proof that the polynomial Hirsch conjecture is false - Pasquale Pillitteri",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkNGelU2ZHI1RjFlcWtCMk9TdDhtTm1VVFNQQmVoQjU1cl9SeDd0Q0tLc19idEF5dWVOelY2bGNNa013WTQyTnZCQURyTDVLbm0waThWQ0xNMmhmSDlfN183WDlxQmljQVZNVWhiREtXWWxBZVhGeWRjdWQ0enl5Y3JwQm05VENLZWpwMDNR?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Российский центр в Афганистане опроверг слухи о запрете женских имен в медкартах - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON000VTRpQk5XVnJjN1ZoTFdoNUZuanFzYVViZTZiT1h6eEhFcDhxWjBxc3hwNEg2U0ZJdzJDU0dkVW5ZRnZwSUFTbkdyTzFHb3FsMjhmdXIzQ005bUVzUGFkQjBvQXVJaXJXZkFzYldtSXN3aEVRWXNkWkVFTXU0d1l6M0x5OVZ3bXVsQXQyaUVsX0w2TzEwUkpBUDlvci1qUzJKM0s0cGZ1M2pLMV9ZZkpGc1QyOTRHV09KMm1R?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-11-30T21:17:10.778111+00:00",
     "sent": true,
     "items": [
@@ -1238,6 +1222,22 @@
         "topic": "Мировая политика и СВО",
         "title": "ВС РФ нанесли массированный удар по объектам ВПК и энергетики Киева - БИЗНЕС Online — Новости Казани",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aSlI2VTRMX21USTZ5NnItRlZBazBMSEtsazhyemZNSmxwREp0RndtdEZSMjZNSE41b09ZNnBFUVoxU2ZmeFRDLXJMN1d3dXB3VUZGeNIBU0FVX3lxTE5acDFDcFVLdzdjMTVxWW9pN1diMTVxRWZFOUFvMWYxNlIzVllOM3BnemlaZldaYXpMeUhjeEJXYVdyRWpEVGNMU2NFQU5HZ0Z0V3c0?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-30T14:06:19.087457+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Удар по зрению: как редкие аутоиммунные болезни грозят детям инвалидностью - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjdHUWJJWmstLXU2aDJ6MDZrbThzbTV5Ty1sdkY2N1c4SFFZbWNNelZrVDZQcDhyX01qWjlicmlLMXRWTFcwQnEwODVxVG1QMW4zQW5XTEJtSzJsMVBobVBhaHRubks4OC1vZVRQUzFEaEdldGhnZHBBQkFDVnFnWFBSa2QzcWZoN1Bqb0Z0RVBTTUtPSm8xMEJycDZ4cHBscUNFLXRBZnhQaEx4eUZmU0R5MWlfM0lIOUE?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Руководитель Microsoft AI предсказал прорывы в биологии и риски потери контроля над ИИ к 2027 году - Runet.news",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9naFRmV0VOM1pzNHVFMjctOWMweDBLSUFIWENCNm9Obks0Xy1EY0hxdEhEWlpPN0pGWVp5ckUtUWFVR00?oc=5"
       }
     ]
   }
