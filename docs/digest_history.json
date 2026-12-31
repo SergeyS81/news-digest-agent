@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-01T10:45:19.483617+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "«Сибур» создал в Татарстане собственные ремонтные мощности для нефтехимии - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnN1Si1JNWtMSi1wQ2pZUTVPem1jenRLOFh0bjluYTQzMF8wSHg4Y0lxekdrT1AwTEwwbzFtbXZzbVpic1dOU0ZOeVBjTVl3Vm1LZTZhNUZJeU5wRk9HMjY0eTR6elk2Z3FtMFBKWlNXdlJHcmhod1VtcFpLRkNJQlVEZ0JQOTRBOWFKaE9DRDFsejhuVm8yb3p1RDNOX25yUk80NTVhckphWUR5NXdXdl92by05UQ?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "ИИ от Anthropic нашел способ взломать один из самых сложных стандартов шифрования в мире - Русская служба The Moscow Times",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOGYtT2RWdFZha1dOcDlEWFVzcUFIR1NtNW1QY3RMNklpc0lOM1hjQjNDcjJaSEd3Wks0VWEzVzNvc2habmhFVjZ1NHdtTmlhTGNlbUJZSkJtT3QwN3d5Yi1Kd0tGd3BoamFRdTRwdU50LUEwRjc4VlQ1QnpKUlRPcU5VMUVVR1ZxQ0ZZN05GTGFqZnBpN0pRdmVjLU42MnVYQ2RfY2s4bGJ4UG01N05SMkZnQXE3SVVfckRRag?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Обычные нейросети продают в даркнете под видом ИИ для взлома - Компьютерра",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmFUazd1ckt2SWwzanYyaDBPZVdMcllVaWlkSHFNZkt1cF9XTWlieThIdlhJSHExZFVpTVFaZFZzQ3FTeHZRUE5YNUpUSTRvWk5fVUtLMHpfblFLVkdaUHZXRVRlY1JHX3RCZjI3Wkx6MXQ1YXBJU1B5bzdGZHpqVjZobEtwWUFOQVBLaTVHb3hGcWVDUkowX0owOENnUQ?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Roundup: Wi-Fi 8 release schedule advances, Korea upgrades 33k buses to Wi-Fi 7, Segra launches managed Wi-Fi 7, Cisco teams up with OpenAI - Wi-Fi NOW Global",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZlhmbnFGV3pHY2pDRlNiLWQ1ZmJuQUpqN2JjclYwNm8tZHRrMnhSTDNJaE4xTXlWOE94YnlURGtUQWswOFdkLTlZNDRiQ1lCS2hCcmdOZEhSbHAzRGxYMEJKY1ZKSkx0WnZTVmFIQ2w5TTNHSTZYUmw1UldINnFic1plX19SVTRuTmVPSVhNakNMSE5EbW03ZHNpTWVHSnlYeVZOa2QwM0NueUE3empIRW5meENva2VKeVhNX002Qk1rbWpjSEhNSl95R2V3ZklmOVVpa1ZfN040aG1GejhuSHMtNlVJZnRMVjVfMjJtbWZHUmpWZGItaXppbGRkeTBlR1E?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Канаду лишили еще одного мирового турнира из-за запрета пускать россиян - БИЗНЕС Online — Новости Казани",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wU0MtWDFtbTVBNE1acXBHSnBCdEJmNmdMZjRVaG9zZ1pOZzY4OHVEU2tFUl8tQ0JlNGZaWG9vZ1RUOUJKRWhYbTY5Zkt0QV9yM3hxQdIBU0FVX3lxTE4yRlBQZy1zMGd5eGx3T1NpYXJ6cFNqZG5CakNTUjgtNi1HdnNCWENOU2s2eG9mbFp0RHpySTVoMjcwbHpKSWVzaEVIdE1GWG9ZVXRv?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-12-02T08:51:22.508751+00:00",
     "sent": true,
     "items": [
@@ -1279,6 +1248,17 @@
         "topic": "Мировая политика и СВО",
         "title": "Новогоднее перемирие России и Украины 31 декабря: где были атаки ВСУ, жертвы - NEWS.ru",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVlZeXpJRE1NZDZSTnpOZjhST0RTQVUxcV9XR1JGYWxDS2xfeW1RUG0yRHZUNHU4aS1RNmVHV2trejFWQUZmb3V3RGhTVklia19VZ01UTVZOZFdrbEhieFc5TTZmRzd1UTN1WFlfVG9SdDBqX3JLc0VIOTdWQXY5ZjNUeEFEQmdHYnk5dk41WDZEeUNaandGajY1bjFDbTVx0gGmAUFVX3lxTFBySU9IdGRSM3ZQLTFDS3lrVFB5bi1xb0JBTFN2d0JpcW1UeGZLQkROQTRIenp4Y3IzbS0temxaSzJ6YnhTSnFUMVZQYjhNdGNteXRnNEh4TUtpMVVqZklwNWVFTFZfaGYwVXZ5Ui1NRUxYOTNBUUM4Mnl2cXo1ekNUWnBfTTZuaWRVamxncEFwOEdjaXFGaVJid1RaaDJ0c01aaTZSbHc?oc=5"
+      }
+    ]
+  },
+  {
+    "run_at": "2026-12-31T17:50:46.423828+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "После кражи кода новейших ИИ-моделей Google хакеры попытались взломать и системы Anthropic - rus tvnet",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc05KbFBWZ1FVT054enJXekJBZ2I2Vld3b1IxMVZET2hJQlpoN0lhZ0hkOERLT0x5WWNJR1hIdXhyMTgwRWJib3kxcHJiNjJGMENFT0M0VF9uNmlvQnRsSDNaSG9OOG05Ym5jVTkza2pidmtpWmMyQWluSGhndnFTTG50SjFSTm9ZMXhCSWVDdHdTM1dsclVLbXZfRThCeEowc1JRMWxDYm9ialo4a0RhaF9PNHdpTHV2djRJ?oc=5"
       }
     ]
   }
