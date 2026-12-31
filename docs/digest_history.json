@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-30T21:17:10.778111+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Anthropic delays launching its latest model - Business Post",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmVHOHFOMGdyejZ1a1gwTU9UMUMteXNHYTRvQTQtOFZCYnZ3X0txVWlGMXpXZ1ZPeUJKVG5FTThUdm1CQ3ctaVJTcjAtaVN1ZmYzSHNqV1NmUEFibmVwZWtmQkFMWE84OWxSdGhaUGwwM2haTFdiclpWSW1oMTFfV0ZneVpTNjJPTlE0RkxGb1g?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-12-01T10:45:19.483617+00:00",
     "sent": true,
     "items": [
@@ -1266,5 +1255,10 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZW92My1XcXRQbER2YW5zdGxocHlnWi0wZWNXY3JEbWVQWnA5elh1VExyZWZOZmVkWDFEZ0k3Z25ZdnRsdU0tWjV0cC13U1ZfeWExNHBXYllGSXFIT1hZU29jcmhOZnFrNW12ZnIwSUY4dmdTeHNXbmZXYmtqUWRZbFpkNE5qdkJUelRvREtHWThPcjBTOE1uaElBcXJVR2NCY0tDZUZ3WGhTX1RIMG5WSTM5ZDhPamtq?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2026-12-31T01:39:42.046017+00:00",
+    "sent": false,
+    "items": []
   }
 ]
