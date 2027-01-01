@@ -1261,5 +1261,26 @@
     "run_at": "2027-01-01T15:45:16.840484+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2027-01-01T22:11:11.721138+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "СВО новости: карта СВО, события 2 января 2027 года, переговоры России и Украины - Life.ru",
+        "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5aSFRPOEZDNmdNYTVSYkducGhTOE5GSFVLdkZhMlZXeTJ3aU85ZFkzSHVPZDN2TUJZNEx1WmVB?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Перемирие на СВО завершилось - Lenta News",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GWHJmenV0Vmd2ZFhDNjJIek9ORUdZNkhIbEZKamNqSGlRUlM5dVhjRkZvVWE4UndkZ1EtR2lqUF8xVERrZlRLRWhVX2FqTGlOZ1NvdF9Rbm5aejM5S3oyR0hfYWdSZVlkdzNuS1hxYmoxQdIBd0FVX3lxTE1KWW5vYS1uX0hwUDBRTEUtdXd3UDBfV1J6QkcxTlhpVVQxTHlndTMxUHhnVTJpT25QZF9QQTFUalVWODhZdzdTZlNJN1VwSWVXbnhBVWFOM0V1MzBkVlNSY185czlYUkpNYXFjc0dOem1tS2U0T1pv?oc=5"
+      },
+      {
+        "topic": "Мировая политика и СВО",
+        "title": "Перемирие в зоне СВО завершилось - The World Inform",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ecm5DWlNhWXdGZHFJckpyS1liSHBLZXhvamdBb1F6RlM1a2JyQWNUTnpFNFB6dTJSNjVwbk9kRU1LY2dfcHRjUE9OZHhlcE5rVnBsRGpkSnR1X1N6MnBQbTNkRFAxak5BaHk5MVRDdWdKZkhFT0Z6OWpRQTA?oc=5"
+      }
+    ]
   }
 ]
