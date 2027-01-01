@@ -1266,5 +1266,21 @@
     "run_at": "2026-12-31T23:27:30.500087+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2027-01-01T06:37:22.081456+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Здравоохранение Татарстана / РКБ",
+        "title": "Мать с ребенком увезли в больницу после отравления газом в частном доме в РТ - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkJrLTdnaERWVkNCb3R2aWVmWDFPc0RocUEwZjZWUHItUnFFQjRuUTd0dTBBbW4tQ2ZXTEQ2TnE0RDNBNGlpYWdGRTFhTk5makt0eDVmdm02Nk9ZZGVfbGphQ0EtdE1JeGs3Y1NuN3FxeXJXUDZyazNNcjJkRnpHckNNZGtmZGpDYkN6WWhKWlpYMDdab0gxTnQwczhaVFFOM1dnMDRzT0w1UUpUaWRPODN0MTZ3UGM?oc=5"
+      },
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "ИИ в 2027 году: прорывы в науке, самоулучшающиеся модели и рост протестов - Euronews.com",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1QzM0NUQ0JwLUh1SWRRTnZyNXhJSDRaa0wyZWlyYTNuRF8tWWY4cC1pcFRTZGtaOFdRT2p4UDF3dV9uUkRhRUppaVhyaXFERUFkSUJXbkhaXy1VdGZXTWJTbFJqME1LYXRGT1hCLV94Z3RPUnVWd0Z5NHc3c1pMRGJPM1lJSlFfZS1MQ050YTMzb0EzRkNRd0VQVHJNR1g3?oc=5"
+      }
+    ]
   }
 ]
