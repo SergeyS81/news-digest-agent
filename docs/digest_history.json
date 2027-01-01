@@ -1,31 +1,5 @@
 [
   {
-    "run_at": "2026-12-02T08:51:22.508751+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "В Татарстане закрыли несколько школ из-за гриппа и ОРВИ – заболеваемость за неделю выросла в 1,5 раза - БИЗНЕС Online — Новости Казани",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0VUMVZ5NmVuTGswSU1xUXY1bllfNGdKOW05bzBieGtmUk9nLU1ZSmZRVlJUb1IyUTB1bkpXQzBib3BnLUVLUlhmZ05UZGZnSUhpLUlTV3dkalZwUFdTSzZ4bXgwd1llSng1Qzd5VlNMM3c2S0RpZzNtaGlBbVczX3I5MkdnSGlHLWxENW5lMGVFQXNuNWw3eVFkbkdxaEnSAVNBVV95cUxQQ3p2b0xFTUo1WXE4NnhtVHZrZ3RXQy00UGdWQmdOU1B0RFZ0OEMtcDFOUUk2aHJ5cXVmYzJmNjFzanZhcldOSTZGeUxCMHFVdFJSSQ?oc=5"
-      },
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Госавтоинспекторы Казани сопроводили автомобиль с роженицей в больницу - Газета «Республика Татарстан",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORU5sak1JWHFNR3VaNmNGOEpoUWVHcUp2LXNFV3VJWUNYaFdsMWR2VnJ2NUZFRl8yRXI1dHZWYml4Q2VrbjZHaTB4aHJINGdkUEFkbEdkVVVtM0xEbnlqMUZ4YzZmdjhyVUhncF9WdlVyWmpnZHVhaVlzWFpoc3k0QlNnUFliVVpCMjMyWnRjY3lWTkYwdWZLekF2TjF3SnQwYjNV?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "В Испании запретили ИИ, который «раздевает» людей на фото и видео - Каталония без посредников",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcHZpcTM1TXgzQ3lRZ0trVUJKQzlqOWVuektXeTEwQ0VWWmlBb2oxTmE2OFk3RDRDX3c3RVBqM0s0RjExNG1GdzROSUlSR2hIU1ZhN191ODNVTmg4N1Fya05JSmwxa2JmMjg1dVZKclJKWGFidFRHSlB5XzJsbHBPemlDcEdMWXVNbUVMcVdVOXhYMF9pRlJZX0U5bURJby1yMWNhcG8zUkJXSkE3M3BLR2txZU5yUGktY1hGdVlBSnFyVm9EX29RU2w4RTRWLXc?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "Google DeepMind Releases CellGemma: Three of Five Ranked Drugs Raised GPNMB Protein in Thyroid Cells - Tech Times",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd1JJaXNldTJndzRHOGQyc2xNZjJNclBsV0ZMbnoxbTR5OVYwQlBHT3VUNjY5NFdIMFEtS0dWS1lEcUdIZlRmOFljUGlEaXFLd21uUUs0MnlwWkhRX3JrRGhPVTM5WjlaOVhaZk1IMDhTejZEQ3NyMmRiMU03NXFsLVE1em41a3prTm84NUJYMHNlOGcxN3otM2s5NnlaaXlmSzUwNHFCM2FSNmszSDBnN3pkRGpGajF3c1BQeGRXVHZyVjktY2pMaTd4MDc5RWZ1YVR3d3hTUHctdjFSa0xOYWVR?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-12-03T11:23:07.635146+00:00",
     "sent": true,
     "items": [
@@ -1282,5 +1256,10 @@
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1QzM0NUQ0JwLUh1SWRRTnZyNXhJSDRaa0wyZWlyYTNuRF8tWWY4cC1pcFRTZGtaOFdRT2p4UDF3dV9uUkRhRUppaVhyaXFERUFkSUJXbkhaXy1VdGZXTWJTbFJqME1LYXRGT1hCLV94Z3RPUnVWd0Z5NHc3c1pMRGJPM1lJSlFfZS1MQ050YTMzb0EzRkNRd0VQVHJNR1g3?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2027-01-01T15:45:16.840484+00:00",
+    "sent": false,
+    "items": []
   }
 ]
