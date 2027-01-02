@@ -1287,5 +1287,16 @@
     "run_at": "2027-01-02T03:21:03.282313+00:00",
     "sent": false,
     "items": []
+  },
+  {
+    "run_at": "2027-01-02T11:19:48.453796+00:00",
+    "sent": true,
+    "items": [
+      {
+        "topic": "Технологии искусственного интеллекта",
+        "title": "Минтранс РФ сообщил о запрете полетов в Иран, Ирак и Израиль - Татар-информ",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbklHSVB2d1FQbjcwTTJLTzRwdlJSTHNDYW1fLVFjekVUVDdkQmhLX1hVWEc2ZE5rSlY1NWF2cjZaU01CSU1lUzV4ZUF5ajhaTjVtbm9YZkhXR2dTM19faHAtTGNYZFNtdXl5c1FTbUFDRllkQnZDVVBVRGpXbS0xa3dMbzVBcXlkQkI0OGdFYlZsdWIzc2hDZDJDVmlzUkRGUEVZ?oc=5"
+      }
+    ]
   }
 ]
