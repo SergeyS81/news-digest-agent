@@ -1,26 +1,5 @@
 [
   {
-    "run_at": "2026-12-03T11:23:07.635146+00:00",
-    "sent": true,
-    "items": [
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Врачи РКБ Татарстана избавили женщину от хронической боли в спине - Татарстан 24",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmdkcnhCWDBQZmtuOW96U3gxbXE2TWlRNXVzN2ZzNzdBLU1id3k2WXg5ODAxUzhNNFVmUENIcU5IU29RN2RUb28xSUZkTnpzQl8ycmRnSkE3ZV9HWnZ1YU4xVGF5RDk1YzdrcWlyRmJubkFlSENZRGRLS1JQVkR4TGNsc2FQSVYwTEdmRklvVjF5XzFqU0VzWG1QMFRtU2hDdVJhVjdhcw?oc=5"
-      },
-      {
-        "topic": "Здравоохранение Татарстана / РКБ",
-        "title": "Глава Роспотребнадзора сообщила о случаях заболевания новым видом коронавируса - Татар-информ",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjVRSjlqdzlJVWF0aUNkQWdiQThmb1hQblRhdHh0QWRUVWN6cmxFRWlyQ0Q0ak5DcGp3REJoM2FWR2VUNGFQS1ZHVGo2MDI3dUdHdVFQMHJPSVV1SXBnN2x4VmZ0UUl4ZGl0aVRoenRmVHpSOTNIUUF4S3BiLV9HbVJDazRqSVhCa3R0ZEhsUVdablQ0bVpEQ09PWDNtcmFJMVpaYkpjUUNhWTNHMlAtZlFvVzBXOU9SY01ISlNhcHo?oc=5"
-      },
-      {
-        "topic": "Технологии искусственного интеллекта",
-        "title": "‘This is not a drill’: World’s biggest tech companies release urgent warning over threat to the internet - The Independent",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnhMY291RXN6MHgxU28zOEhSeGdnd0NfYXhrQ29XZ2w3VDFqX3J5THNVczZYZnBGczV0SjBud0Q5M1l0OFZFZTNhcXlBOXBiS0gyQnNqOWJxUGJFbjBkSVN3NktvWDlPUjJtb3F3bUxrWkxaNkRQYS1MaDFNSTdiYUd0YU0yTlFOV3JNb1Q5N1VkQ1NQeVNpM2s4UHVNOE1ybEI2VENDVDZIYkNwZEE?oc=5"
-      }
-    ]
-  },
-  {
     "run_at": "2026-12-04T07:48:51.919845+00:00",
     "sent": true,
     "items": [
@@ -1298,5 +1277,10 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbklHSVB2d1FQbjcwTTJLTzRwdlJSTHNDYW1fLVFjekVUVDdkQmhLX1hVWEc2ZE5rSlY1NWF2cjZaU01CSU1lUzV4ZUF5ajhaTjVtbm9YZkhXR2dTM19faHAtTGNYZFNtdXl5c1FTbUFDRllkQnZDVVBVRGpXbS0xa3dMbzVBcXlkQkI0OGdFYlZsdWIzc2hDZDJDVmlzUkRGUEVZ?oc=5"
       }
     ]
+  },
+  {
+    "run_at": "2027-01-02T18:14:28.363452+00:00",
+    "sent": false,
+    "items": []
   }
 ]
